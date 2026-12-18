@@ -20,6 +20,19 @@ By the end of this chapter, you will be able to:
 - [01 What is agentic AI](01-what-is-agentic-ai.md)
 - [03 LLM fundamentals](03-llm-fundamentals.md)
 
+## Prompt anatomy
+
+```mermaid
+flowchart TD
+    SP["System prompt
+role, boundaries, conventions"] --> CTX["Context
+conversation so far"]
+    CTX --> U["User turn
+the request"]
+    U --> M["Model
+reads all three as one input"]
+```
+
 ## Conceptual foundation
 
 Prompt engineering in 2026 is not what it was in 2023. The "write a clever prompt that makes the model do something surprising" era is over. Modern prompt engineering is closer to API design: you are defining a contract between a human intent and a model behavior, and the contract has to be explicit, versioned, and testable. The model is good enough that the prompt does not need to be clever - it needs to be clear.
