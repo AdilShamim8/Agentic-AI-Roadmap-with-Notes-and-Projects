@@ -17,6 +17,19 @@ Estimated time: 2 hours
 
 - [01 LangGraph Platform](01-langgraph-platform.md)
 
+## From graph to deployment
+
+```mermaid
+flowchart LR
+    G["Graph code"] --> B["langgraph build"]
+    B --> I["Image
+graph + deps + API"]
+    I --> K["Kubernetes
+replicas, probes"]
+    K --> PG["Postgres
+checkpoints"]
+```
+
 ## Conceptual foundation
 
 Self-hosted Docker is the alternative to the managed platform. The current flow is `langgraph build`: the CLI reads your `langgraph.json` and generates a production container image with the LangGraph server and your graphs already in it - there is no prebuilt base image to hand-write a Dockerfile around anymore (the old `langchain/langgraph` image is gone). Postgres backs checkpointing and the Store; Redis is optional, for caching.
