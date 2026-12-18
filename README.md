@@ -39,6 +39,9 @@ The ten modules below are the spine of the roadmap. Each is self-contained with 
 - [08 Production](08-production/) — LangGraph Platform, Docker, Kubernetes, checkpointing, cost optimization, governance, continuous improvement
 - [09 Emerging topics](09-emerging-topics/) — agent OS, long-horizon memory, autonomous SDLC, agentic browsers, self-improving agents, safety
 - [10 Interview preparation](10-interview-preparation/) — the rounds and rubrics, system design cases, mock transcripts, behavioral STAR bank, the four-week sprint
+- [11 Agent Skills](11-agent-skills/) — the Agent Skills format, runtime, and the five working skills in skills/
+- [12 Harness engineering](12-harness-engineering/) — the control plane: grants, budgets, gates, traces, recovery
+- [13 Agent security](13-agent-security/) — threat models, injection and poisoning defenses, safe demonstrations — the rounds and rubrics, system design cases, mock transcripts, behavioral STAR bank, the four-week sprint
 
 ## Field guide
 
