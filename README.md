@@ -4,6 +4,8 @@ A production-grade, hands-on curriculum for building agentic AI systems with Lan
 
 Star this repo to follow updates. To contribute, read [CONTRIBUTING.md](CONTRIBUTING.md) and [STYLING.md](STYLING.md).
 
+New here? Start with [START-HERE.md](START-HERE.md) - prerequisites, five-minute setup, and the beginner path on one page.
+
 ## What this is
 
 A structured learning path that takes you from LLM fundamentals to production multi-agent systems. Every chapter ships with runnable code, a golden dataset, an evaluator, and a production-readiness checklist. Every project is specced to portfolio depth. The goal is not to teach you what agentic AI is — it is to make you an engineer who can ship agentic systems that work.
