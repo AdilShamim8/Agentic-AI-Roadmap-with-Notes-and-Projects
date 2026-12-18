@@ -18,6 +18,19 @@ Estimated time: 2 hours
 - [01 Conversational agents](01-conversational-agents.md)
 - [02 Persistence and memory](02-persistence-and-memory.md)
 
+## Interrupt and resume
+
+```mermaid
+sequenceDiagram
+    participant G as Graph
+    participant H as Human
+    G->>G: interrupt(proposal)
+    G-->>H: structured proposal
+    H->>H: approve or edit
+    H-->>G: Command(resume=decision)
+    G->>G: node continues with the value
+```
+
 ## Conceptual foundation
 
 Human-in-the-loop (HITL) is the pattern where an agent pauses mid-execution to ask a human for input. The two main forms:
