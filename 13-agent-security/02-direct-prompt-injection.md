@@ -43,7 +43,7 @@ flowchart TD
     V -- ok --> O[Action executes, logged]
 ```
 
-1. Task contract ([chapter 04 of module 12](../../12-harness-engineering/04-task-contracts-and-intent.md)): the declared purpose bounds what this run may do. The injection must stay in-purpose to execute.
+1. Task contract ([chapter 04 of module 12](../12-harness-engineering/04-task-contracts-and-intent.md)): the declared purpose bounds what this run may do. The injection must stay in-purpose to execute.
 2. Grants: even a fully hijacked model can call only the tools the role may call. The user's instructions cannot edit the registry.
 3. Tenant and identity scoping in the tool layer: "check order 2" fails server-side when order 2 is not the caller's.
 4. Output validation (chapter 11): what leaves the agent - to the user or to a downstream system - is checked against the shape and scope it may have.
@@ -79,8 +79,8 @@ You can run an injection attempt against your own system, name the layer that st
 
 ## References
 
-- [Harness tool mediation](../../12-harness-engineering/09-tool-mediation.md) - the pipeline every proposal passes
-- [examples/agent_security_demo.py](../../examples/agent_security_demo.py) - the attack, mounted safely, blocked structurally
+- [Harness tool mediation](../12-harness-engineering/09-tool-mediation.md) - the pipeline every proposal passes
+- [examples/agent_security_demo.py](../examples/agent_security_demo.py) - the attack, mounted safely, blocked structurally
 
 ## Previous and next
 

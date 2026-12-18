@@ -27,7 +27,7 @@ Everything so far governs what may happen. This chapter governs what is happenin
 - Pause: hold the run at the next boundary - the next tool proposal or the next step. The harness holds pending proposals without executing them; nothing is lost, nothing continues.
 - Block: a scoped stop - refuse one tool (or one tool class) for this run or this tenant, and let the rest proceed. The surgical instrument.
 - Cancel: stop the run now. Side effects in flight are handled by the cancellation contract (below).
-- Quarantine: cancel plus isolation - the run's outputs and memory writes are held pending review. For suspected compromise, covered in [module 13](../../13-agent-security/).
+- Quarantine: cancel plus isolation - the run's outputs and memory writes are held pending review. For suspected compromise, covered in [module 13](../13-agent-security/).
 
 ## Cancellation that actually stops things
 
@@ -67,7 +67,7 @@ You can write an incident protocol with the right verb for each scenario, and yo
 ## References
 
 - Ken Huang, Harness Engineering (researched via the official public companion repository) - runtime steering and expiring overlays
-- [examples/agent_harness_demo.py](../../examples/agent_harness_demo.py) - pause, cancel, and the contract, tested
+- [examples/agent_harness_demo.py](../examples/agent_harness_demo.py) - pause, cancel, and the contract, tested
 
 ## Previous and next
 

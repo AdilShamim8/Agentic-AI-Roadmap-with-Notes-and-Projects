@@ -14,7 +14,7 @@ Estimated time: 45 minutes
 
 ## Prerequisites
 
-- [12 Harness engineering](../../12-harness-engineering/), at minimum [chapter 01](../../12-harness-engineering/01-harness-vs-framework.md)
+- [12 Harness engineering](../12-harness-engineering/), at minimum [chapter 01](../12-harness-engineering/01-harness-vs-framework.md)
 
 ## Why this matters
 
@@ -48,9 +48,9 @@ flowchart TD
     A -.delegation abuse.-> ACT
 ```
 
-1. Instruction channels: anything the model reads can carry instructions - the user's message (legitimate), retrieved documents (tier 4 per [context trust](../../12-harness-engineering/06-context-trust-and-provenance.md)).
-2. Authority channels: the tools the agent can call, the credentials it holds - the [registry](../../12-harness-engineering/02-agent-identity-and-least-privilege.md).
-3. Belief channels: memory writes that steer future runs - the [memory gate](../../12-harness-engineering/07-memory-governance.md).
+1. Instruction channels: anything the model reads can carry instructions - the user's message (legitimate), retrieved documents (tier 4 per [context trust](../12-harness-engineering/06-context-trust-and-provenance.md)).
+2. Authority channels: the tools the agent can call, the credentials it holds - the [registry](../12-harness-engineering/02-agent-identity-and-least-privilege.md).
+3. Belief channels: memory writes that steer future runs - the [memory gate](../12-harness-engineering/07-memory-governance.md).
 4. Trust channels: outputs that downstream systems or humans act on without re-checking.
 
 ## Ranking the defenses
@@ -59,7 +59,7 @@ The harness chapters built the defenses; the threat model tells you which to dep
 
 - Against hostile users: contracts and drift detection (their request may be legitimate, their goals may not be).
 - Against hostile content: tier-4 quarantine - quoted, never obeyed - plus structural grants that no instruction in any document can clear.
-- Against compromised dependencies: provenance, validation, scoped execution - skills' [four defenses](../../11-agent-skills/15-skill-security.md).
+- Against compromised dependencies: provenance, validation, scoped execution - skills' [four defenses](../11-agent-skills/15-skill-security.md).
 - Against insiders: redaction at write time, subject-keyed namespaces, erasure.
 - Against A2A peers: per-caller authorization at the server, delegation chains with bounded authority.
 
@@ -89,8 +89,8 @@ You can fill the table for any agent system from memory, and for each gain eithe
 ## References
 
 - OWASP agentic security resources - the industry baseline this module extends
-- [Harness engineering](../../12-harness-engineering/) - the control plane every defense lives in
+- [Harness engineering](../12-harness-engineering/) - the control plane every defense lives in
 
 ## Previous and next
 
-Previous: [12 Harness engineering](../../12-harness-engineering/). Next: [02 Direct prompt injection](02-direct-prompt-injection.md).
+Previous: [12 Harness engineering](../12-harness-engineering/). Next: [02 Direct prompt injection](02-direct-prompt-injection.md).

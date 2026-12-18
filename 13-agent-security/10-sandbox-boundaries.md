@@ -14,7 +14,7 @@ Estimated time: 30 minutes
 
 ## Prerequisites
 
-- [09 Supply-chain risk](09-supply-chain.md) and [12 Harness chapter 09](../../12-harness-engineering/09-tool-mediation.md)
+- [09 Supply-chain risk](09-supply-chain.md) and [12 Harness chapter 09](../12-harness-engineering/09-tool-mediation.md)
 
 ## Why this matters
 
@@ -24,7 +24,7 @@ When your agent executes code - skill scripts, a coding agent's patches, a brows
 
 Match the strength to what runs inside:
 
-1. Process-level (default): scripts run in-process with no network and filesystem scoped to a working directory. Adequate for read-only helpers; the [skills' execution policy](../../examples/skill_runtime_demo.py) is a process-level sandbox's policy layer.
+1. Process-level (default): scripts run in-process with no network and filesystem scoped to a working directory. Adequate for read-only helpers; the [skills' execution policy](../examples/skill_runtime_demo.py) is a process-level sandbox's policy layer.
 2. Container-level: untrusted code runs in a container with dropped capabilities, a writable overlay, and egress through a proxy that whitelists. For coding agents and anything importing packages.
 3. VM/microVM-level: hardware-isolated, for long-running or high-risk autonomous work where container escapes are in scope.
 
@@ -42,7 +42,7 @@ For each of these, the containment is not the sandbox - it is the harness: tiers
 
 ## Worked example
 
-The repo's own runtimes are deliberately process-level: skill scripts execute through the runtime's policy with a path-escape check and a deny-by-default allowlist - the right sandbox for read-only, stdlib-only helpers. The [self-healing code agent project](../../projects/04-self-healing-code-agent/README.md) describes the container-level version for real code execution, and its INTERVIEW.md makes the same point: "the agent proposes, the pipeline disposes" is the sandbox's policy layer, whatever the isolation level.
+The repo's own runtimes are deliberately process-level: skill scripts execute through the runtime's policy with a path-escape check and a deny-by-default allowlist - the right sandbox for read-only, stdlib-only helpers. The [self-healing code agent project](../projects/04-self-healing-code-agent/README.md) describes the container-level version for real code execution, and its INTERVIEW.md makes the same point: "the agent proposes, the pipeline disposes" is the sandbox's policy layer, whatever the isolation level.
 
 ## Common mistakes
 
@@ -67,8 +67,8 @@ Every execution path in your system has a named sandbox level justified by its c
 
 ## References
 
-- [Tool mediation](../../12-harness-engineering/09-tool-mediation.md) - the policy layer inside any sandbox
-- [Project 04](../../projects/04-self-healing-code-agent/README.md) - the container-level case
+- [Tool mediation](../12-harness-engineering/09-tool-mediation.md) - the policy layer inside any sandbox
+- [Project 04](../projects/04-self-healing-code-agent/README.md) - the container-level case
 
 ## Previous and next
 

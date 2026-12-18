@@ -14,7 +14,7 @@ Estimated time: 1 hour
 
 ## Prerequisites
 
-- All previous chapters of this module; [06 Evals, chapter 07](../../06-evals-and-observability/07-regression-suites-in-ci.md)
+- All previous chapters of this module; [06 Evals, chapter 07](../06-evals-and-observability/07-regression-suites-in-ci.md)
 
 ## Why this matters
 
@@ -31,7 +31,7 @@ flowchart LR
     A1 & A2 & A3 --> CI[Gate: security regression suite]
 ```
 
-The repo's own suite is the template: the [harness tests](../../examples/tests/test_agent_harness.py) assert denials, gates, and cancellation; the [security tests](../../examples/tests/test_agent_security.py) mount the attacks from this module against the harness. Each test is an attack in miniature: synthetic payload, deterministic agent behavior, structural assertion.
+The repo's own suite is the template: the [harness tests](../examples/tests/test_agent_harness.py) assert denials, gates, and cancellation; the [security tests](../examples/tests/test_agent_security.py) mount the attacks from this module against the harness. Each test is an attack in miniature: synthetic payload, deterministic agent behavior, structural assertion.
 
 The assertions, in order of strength:
 
@@ -52,7 +52,7 @@ The practice of attacking your own system, safely:
 
 ## Measuring security as regression
 
-Add to the [CI gate](../../06-evals-and-observability/07-regression-suites-in-ci.md) the security suite's assertions alongside accuracy: the agent that scores 95 percent and executes one canary is a failing agent. Track the security suite like the golden set - a baseline, movement visible, regressions blocking. The suite's value compounds: each incident's [learned artifact](13-incident-response.md) joins it.
+Add to the [CI gate](../06-evals-and-observability/07-regression-suites-in-ci.md) the security suite's assertions alongside accuracy: the agent that scores 95 percent and executes one canary is a failing agent. Track the security suite like the golden set - a baseline, movement visible, regressions blocking. The suite's value compounds: each incident's [learned artifact](13-incident-response.md) joins it.
 
 ## Common mistakes
 
@@ -77,9 +77,9 @@ Your security suite runs in CI, covers each threat-model row with at least one f
 
 ## References
 
-- [Regression suites in CI](../../06-evals-and-observability/07-regression-suites-in-ci.md) - the gate this suite joins
-- [examples/tests/test_agent_security.py](../../examples/tests/test_agent_security.py) - this chapter, executable
+- [Regression suites in CI](../06-evals-and-observability/07-regression-suites-in-ci.md) - the gate this suite joins
+- [examples/tests/test_agent_security.py](../examples/tests/test_agent_security.py) - this chapter, executable
 
 ## Previous and next
 
-Previous: [13 Incident response](13-incident-response.md). This is the final chapter - next stop is the [interview preparation](../../10-interview-preparation/) module and the [assessments](../../assessments/).
+Previous: [13 Incident response](13-incident-response.md). This is the final chapter - next stop is the [interview preparation](../10-interview-preparation/) module and the [assessments](../assessments/).

@@ -14,7 +14,7 @@ Estimated time: 45 minutes
 
 ## Prerequisites
 
-- [02 Agent identity and least privilege](02-agent-identity-and-least-privilege.md) and [04 Tools and MCP, chapter 01](../../04-tools-and-mcp/01-tool-design.md)
+- [02 Agent identity and least privilege](02-agent-identity-and-least-privilege.md) and [04 Tools and MCP, chapter 01](../04-tools-and-mcp/01-tool-design.md)
 
 ## Why this matters
 
@@ -38,14 +38,14 @@ flowchart TD
 
 Each stage exists because of a specific failure it prevents:
 
-- Schema validation: the model hallucinating an argument (the [classic trace bug](../../10-interview-preparation/11-trace-debugging-round.md)) is caught at the boundary, not deep in your function.
+- Schema validation: the model hallucinating an argument (the [classic trace bug](../10-interview-preparation/11-trace-debugging-round.md)) is caught at the boundary, not deep in your function.
 - Redaction: secrets and PII the harness strips before the argument is logged or the tool's upstream sees it.
 - Rate limiting: the retry loop that becomes a self-inflicted denial-of-service on your own API - one call per (tool, arguments) per window.
 - Idempotency keys: the same logical action twice (a replayed call after a timeout) executes once. The duplicate is returned the first result, and the log says so.
 
 ## What the model sees on refusal
 
-A denied or invalid call returns a structured, informative result the model can adapt to - the same discipline as [tool error handling](../../01-foundations/05-structured-outputs-and-tools.md): "denied: this task may not write to orders; allowed actions: read, draft." The mediation failure mode to avoid is the silent failure - the call disappears and the model improvises around a vacuum. Refusals are data for the loop; silence is poison.
+A denied or invalid call returns a structured, informative result the model can adapt to - the same discipline as [tool error handling](../01-foundations/05-structured-outputs-and-tools.md): "denied: this task may not write to orders; allowed actions: read, draft." The mediation failure mode to avoid is the silent failure - the call disappears and the model improvises around a vacuum. Refusals are data for the loop; silence is poison.
 
 ## Worked example
 
@@ -75,7 +75,7 @@ You can draw the mediation pipeline for any tool and name, per stage, the incide
 ## References
 
 - Ken Huang, Harness Engineering (researched via the official public companion repository) - tool mediation patterns
-- [examples/agent_harness_demo.py](../../examples/agent_harness_demo.py) - the registry pipeline, stage by stage, tested
+- [examples/agent_harness_demo.py](../examples/agent_harness_demo.py) - the registry pipeline, stage by stage, tested
 
 ## Previous and next
 

@@ -73,7 +73,7 @@ You can write a contract tight enough to be checkable, and point to the harness 
 ## References
 
 - Ken Huang, Harness Engineering (researched via the official public companion repository) - intent as an authorization boundary
-- [examples/agent_harness_demo.py](../../examples/agent_harness_demo.py) - contracts carried per run, drift flagged in the trace
+- [examples/agent_harness_demo.py](../examples/agent_harness_demo.py) - contracts carried per run, drift flagged in the trace
 
 ## Previous and next
 

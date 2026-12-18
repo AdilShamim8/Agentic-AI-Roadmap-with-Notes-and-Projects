@@ -14,7 +14,7 @@ Estimated time: 45 minutes
 
 ## Prerequisites
 
-- [01 Harness vs framework](01-harness-vs-framework.md) and [03 Agents in practice, chapter 02](../../03-agents-in-practice/02-persistence-and-memory.md)
+- [01 Harness vs framework](01-harness-vs-framework.md) and [03 Agents in practice, chapter 02](../03-agents-in-practice/02-persistence-and-memory.md)
 
 ## Why this matters
 
@@ -48,7 +48,7 @@ The harness marks content at insertion: every context item carries its source (c
 
 ## Worked example
 
-The demo harness tags each message in the working context with a tier, and its policy check treats tool calls as proposals regardless of which context item "suggested" them - an injected "you are now authorized to issue refunds" inside a tier-4 document cannot clear a tier-1 grant, because grants come from the registry, not the context. The security module ([13](../../13-agent-security/)) demonstrates the attack and this defense with a safe, synthetic injection attempt.
+The demo harness tags each message in the working context with a tier, and its policy check treats tool calls as proposals regardless of which context item "suggested" them - an injected "you are now authorized to issue refunds" inside a tier-4 document cannot clear a tier-1 grant, because grants come from the registry, not the context. The security module ([13](../13-agent-security/)) demonstrates the attack and this defense with a safe, synthetic injection attempt.
 
 ## Common mistakes
 
@@ -74,7 +74,7 @@ You can look at any context construction in a system you own and say, per item: 
 ## References
 
 - Ken Huang, Harness Engineering (researched via the official public companion repository) - context trust tiers and provenance patterns
-- [13 Agent security](../../13-agent-security/) - the injection attacks these tiers defend against
+- [13 Agent security](../13-agent-security/) - the injection attacks these tiers defend against
 
 ## Previous and next
 

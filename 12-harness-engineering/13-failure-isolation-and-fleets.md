@@ -14,7 +14,7 @@ Estimated time: 45 minutes
 
 ## Prerequisites
 
-- [12 Checkpointing and recovery](12-checkpointing-recovery-and-compensating-actions.md) and [08 Production](../../08-production/)
+- [12 Checkpointing and recovery](12-checkpointing-recovery-and-compensating-actions.md) and [08 Production](../08-production/)
 
 ## Why this matters
 
@@ -34,7 +34,7 @@ flowchart TD
     M -- per-tenant quota --> O[Back-pressure when exceeded]
 ```
 
-- Tenant bulkheads: each tenant's work queues and workers separately, so one tenant's spike is their own delay. The multi-tenancy seams of [08 Production, chapter 04](../../08-production/04-checkpointing-and-durability.md), now with queues.
+- Tenant bulkheads: each tenant's work queues and workers separately, so one tenant's spike is their own delay. The multi-tenancy seams of [08 Production, chapter 04](../08-production/04-checkpointing-and-durability.md), now with queues.
 - Tool-class bulkheads: destructive tools on their own execution path - a slow refund API never blocks reads.
 - Shared-resource quotas: the model gateway and each upstream get per-tenant and global rate limits with back-pressure (queue, reject, or shed) chosen per class - never silent retry storms.
 
@@ -47,7 +47,7 @@ flowchart TD
 
 ## Quarantine, not restart
 
-The classical response to a misbehaving worker is restart. For a possibly-compromised agent, restart is evidence destruction: the poisoned state, the trace tail, the in-flight effects - all gone. Quarantine: stop the worker, hold its outputs and memory writes pending review, capture the trace, and route its tasks elsewhere. The security module's incident procedure ([13 Agent security](../../13-agent-security/)) starts here; this chapter provides the mechanism.
+The classical response to a misbehaving worker is restart. For a possibly-compromised agent, restart is evidence destruction: the poisoned state, the trace tail, the in-flight effects - all gone. Quarantine: stop the worker, hold its outputs and memory writes pending review, capture the trace, and route its tasks elsewhere. The security module's incident procedure ([13 Agent security](../13-agent-security/)) starts here; this chapter provides the mechanism.
 
 ## Common mistakes
 
@@ -74,7 +74,7 @@ You can bulkhead a multi-tenant, multi-agent deployment and explain, per shared 
 
 - Ken Huang, Harness Engineering (researched via the official public companion repository) - fleet scalability and quarantine patterns
 - [The owner's Harness-Engineering repository](https://github.com/AdilShamim8/Harness-Engineering) - advanced fleet material, separate repository
-- [08 Production](../../08-production/) - the deployment substrate this coordinates
+- [08 Production](../08-production/) - the deployment substrate this coordinates
 
 ## Previous and next
 

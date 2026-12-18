@@ -14,7 +14,7 @@ Estimated time: 45 minutes
 
 ## Prerequisites
 
-- [06 Evals and observability, chapter 05](../../06-evals-and-observability/05-langsmith-tracing.md) - the tracing substrate this chapter governs
+- [06 Evals and observability, chapter 05](../06-evals-and-observability/05-langsmith-tracing.md) - the tracing substrate this chapter governs
 
 ## Why this matters
 
@@ -72,8 +72,8 @@ Your system's trace answers the four incident questions from the log alone - and
 
 ## References
 
-- [06 Evals and observability](../../06-evals-and-observability/) - the tracing substrate
-- [examples/agent_harness_demo.py](../../examples/agent_harness_demo.py) - the decision trace, tested against
+- [06 Evals and observability](../06-evals-and-observability/) - the tracing substrate
+- [examples/agent_harness_demo.py](../examples/agent_harness_demo.py) - the decision trace, tested against
 
 ## Previous and next
 

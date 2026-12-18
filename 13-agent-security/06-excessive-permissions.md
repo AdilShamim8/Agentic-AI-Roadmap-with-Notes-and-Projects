@@ -14,7 +14,7 @@ Estimated time: 30 minutes
 
 ## Prerequisites
 
-- [12 Harness chapter 02](../../12-harness-engineering/02-agent-identity-and-least-privilege.md)
+- [12 Harness chapter 02](../12-harness-engineering/02-agent-identity-and-least-privilege.md)
 
 ## Why this matters
 
@@ -30,13 +30,13 @@ Unauthorized execution rarely begins with an exploit; it begins with a grant tha
 
 Blast radius is enumerable, not vibes: for each identity, the product of (tools callable) x (tenants reachable) x (data classes touchable) x (actions irreversible). The review exercise is mechanical:
 
-1. The table: every identity, every grant, every scope - the artifact from [harness chapter 02's exercise](../../12-harness-engineering/02-agent-identity-and-least-privilege.md).
+1. The table: every identity, every grant, every scope - the artifact from [harness chapter 02's exercise](../12-harness-engineering/02-agent-identity-and-least-privilege.md).
 2. The why: for each row, the feature that requires it. No feature, no grant - "just in case" is not a reason, it is an incident waiting for a timeline.
 3. The expiry: when was this grant last used? The trace answers. Grants unused for a window are removed, not celebrated as headroom.
 
 ## Unauthorized execution, prevented
 
-The unauthorized-execution test is the registry's own test suite: for every tool, the identity that should not call it, attempted and denied. The [harness tests](../../examples/tests/test_agent_harness.py) assert denials by default - the same pattern, applied to your real system, is the permission regression gate. The failure mode to design against: a new tool added to the registry without grants, silently inheriting ambient authority because the runtime defaults to allow - the harness defaults to deny for exactly this reason.
+The unauthorized-execution test is the registry's own test suite: for every tool, the identity that should not call it, attempted and denied. The [harness tests](../examples/tests/test_agent_harness.py) assert denials by default - the same pattern, applied to your real system, is the permission regression gate. The failure mode to design against: a new tool added to the registry without grants, silently inheriting ambient authority because the runtime defaults to allow - the harness defaults to deny for exactly this reason.
 
 ## Common mistakes
 
@@ -61,8 +61,8 @@ Your system's permission table exists, every row has a feature and a last-used d
 
 ## References
 
-- [Agent identity and least privilege](../../12-harness-engineering/02-agent-identity-and-least-privilege.md)
-- [examples/tests/test_agent_harness.py](../../examples/tests/test_agent_harness.py) - the deny-half pattern
+- [Agent identity and least privilege](../12-harness-engineering/02-agent-identity-and-least-privilege.md)
+- [examples/tests/test_agent_harness.py](../examples/tests/test_agent_harness.py) - the deny-half pattern
 
 ## Previous and next
 

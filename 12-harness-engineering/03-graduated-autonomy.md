@@ -14,7 +14,7 @@ Estimated time: 45 minutes
 
 ## Prerequisites
 
-- [02 Agent identity and least privilege](02-agent-identity-and-least-privilege.md) and [03 Agents in practice, chapter 04](../../03-agents-in-practice/04-human-in-the-loop.md)
+- [02 Agent identity and least privilege](02-agent-identity-and-least-privilege.md) and [03 Agents in practice, chapter 04](../03-agents-in-practice/04-human-in-the-loop.md)
 
 ## Why this matters
 
@@ -44,7 +44,7 @@ Each rung binds three things: the tool set (what may be called), the gates (what
 
 ## Worked example
 
-The repo's support-agent design runs refunds at rung 2: under the threshold with approval, and the [project 02](../../projects/02-customer-support-multi-agent/README.md) story is the canonical interview version. The demo harness runs the same shape: an `ApprovalGate` holds a destructive tool until a human decision arrives; the tests assert the tool does not execute without the approval event - the rung, proven.
+The repo's support-agent design runs refunds at rung 2: under the threshold with approval, and the [project 02](../projects/02-customer-support-multi-agent/README.md) story is the canonical interview version. The demo harness runs the same shape: an `ApprovalGate` holds a destructive tool until a human decision arrives; the tests assert the tool does not execute without the approval event - the rung, proven.
 
 ## Common mistakes
 
@@ -70,7 +70,7 @@ You can assign any task to a rung with its binding triple, and name the evidence
 ## References
 
 - Ken Huang, Harness Engineering (researched via the official public companion repository) - the graduated-autonomy pattern
-- [examples/agent_harness_demo.py](../../examples/agent_harness_demo.py) - the approval gate, tested
+- [examples/agent_harness_demo.py](../examples/agent_harness_demo.py) - the approval gate, tested
 
 ## Previous and next
 

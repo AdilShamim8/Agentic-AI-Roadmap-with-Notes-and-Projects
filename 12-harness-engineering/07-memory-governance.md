@@ -14,7 +14,7 @@ Estimated time: 45 minutes
 
 ## Prerequisites
 
-- [03 Agents in practice, chapter 02](../../03-agents-in-practice/02-persistence-and-memory.md) - the Store mechanics this chapter governs
+- [03 Agents in practice, chapter 02](../03-agents-in-practice/02-persistence-and-memory.md) - the Store mechanics this chapter governs
 
 ## Why this matters
 
@@ -61,7 +61,7 @@ You can design the write policy, ledger, and tombstone procedure for any long-te
 ## References
 
 - Ken Huang, Harness Engineering (researched via the official public companion repository) - the memory state-firewall and ledger patterns
-- [09 Emerging topics, chapter 02](../../09-emerging-topics/02-long-horizon-memory.md) - what memory must carry, ungoverned
+- [09 Emerging topics, chapter 02](../09-emerging-topics/02-long-horizon-memory.md) - what memory must carry, ungoverned
 
 ## Previous and next
 

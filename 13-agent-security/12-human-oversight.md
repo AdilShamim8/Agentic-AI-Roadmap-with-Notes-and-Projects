@@ -14,7 +14,7 @@ Estimated time: 30 minutes
 
 ## Prerequisites
 
-- [12 Harness chapter 05](../../12-harness-engineering/05-approval-gates.md)
+- [12 Harness chapter 05](../12-harness-engineering/05-approval-gates.md)
 
 ## Why this matters
 
@@ -22,18 +22,18 @@ Human oversight is the control everyone asks for after the incident and the one 
 
 ## The oversight patterns
 
-1. Gates (per action): the [approval gate](../../12-harness-engineering/05-approval-gates.md) - the strongest, most expensive oversight. Reserved for the destructive class; its cost is approver attention, so its budget is small by design.
-2. Sampling (post action): a fraction of completed runs is reviewed - 2 percent of reads, 20 percent of first-time actions, 100 percent of a new tool's first week. Catches patterns gates never see; the [continuous-improvement loop](../../08-production/07-continuous-improvement.md) is the operational home.
-3. Thresholds (statistical): oversight triggered by deviation, not by schedule - refusal rate jumps, cost per run up, step counts drifting. The [observability](../../06-evals-and-observability/) chapters supply the detectors; oversight is what they trigger.
+1. Gates (per action): the [approval gate](../12-harness-engineering/05-approval-gates.md) - the strongest, most expensive oversight. Reserved for the destructive class; its cost is approver attention, so its budget is small by design.
+2. Sampling (post action): a fraction of completed runs is reviewed - 2 percent of reads, 20 percent of first-time actions, 100 percent of a new tool's first week. Catches patterns gates never see; the [continuous-improvement loop](../08-production/07-continuous-improvement.md) is the operational home.
+3. Thresholds (statistical): oversight triggered by deviation, not by schedule - refusal rate jumps, cost per run up, step counts drifting. The [observability](../06-evals-and-observability/) chapters supply the detectors; oversight is what they trigger.
 4. Escalation (event-driven): the agent itself, or a downstream validator, flags for review - uncertainty, drift, a [canary](03-indirect-injection.md) tripped. The cheapest oversight per unit of safety: the system asks for help only when help is needed.
 
 ## Keeping approvers effective
 
 The failure mode of every oversight system: the approver becomes a formality. The defenses:
 
-- Structured proposals: approval on a one-line risk statement with the [structured proposal format](../../12-harness-engineering/05-approval-gates.md), not a wall of context. Attention spent understanding is attention not spent rubber-stamping.
+- Structured proposals: approval on a one-line risk statement with the [structured proposal format](../12-harness-engineering/05-approval-gates.md), not a wall of context. Attention spent understanding is attention not spent rubber-stamping.
 - Skin in the record: the approver's identity is on the decision. Named approvals get read; anonymous ones get clicked.
-- Reversal drills: the [compensating action](../../12-harness-engineering/12-checkpointing-recovery-and-compensating-actions.md) path is rehearsed, so "yes" is a decision, not a bet that nothing will go wrong.
+- Reversal drills: the [compensating action](../12-harness-engineering/12-checkpointing-recovery-and-compensating-actions.md) path is rehearsed, so "yes" is a decision, not a bet that nothing will go wrong.
 - Honest budgets: if the queue exceeds the approvers, the system degrades to gates-off or runs-stop - never to gates-bypassed. Which one is a policy decision made in advance.
 
 ## When oversight is the wrong control
@@ -63,8 +63,8 @@ Your oversight allocation is a written budget with a metric attached - and you c
 
 ## References
 
-- [Approval gates](../../12-harness-engineering/05-approval-gates.md) - the per-action pattern
-- [Graduated autonomy](../../12-harness-engineering/03-graduated-autonomy.md) - where each rung's oversight lives
+- [Approval gates](../12-harness-engineering/05-approval-gates.md) - the per-action pattern
+- [Graduated autonomy](../12-harness-engineering/03-graduated-autonomy.md) - where each rung's oversight lives
 
 ## Previous and next
 

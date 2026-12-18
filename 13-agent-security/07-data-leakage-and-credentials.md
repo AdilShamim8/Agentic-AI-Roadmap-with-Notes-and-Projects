@@ -14,7 +14,7 @@ Estimated time: 30 minutes
 
 ## Prerequisites
 
-- [12 Harness chapter 14](../../12-harness-engineering/14-data-governance.md)
+- [12 Harness chapter 14](../12-harness-engineering/14-data-governance.md)
 
 ## Why this matters
 
@@ -22,8 +22,8 @@ An agent aggregates, copies, and repeats - which makes it a remarkably efficient
 
 ## The four leakage paths
 
-1. Outputs: the agent's answer carries more than intended - the other tenant's order in a summary, the PII in an "example." Controlled by output validation and [classification-aware routing](../../12-harness-engineering/14-data-governance.md).
-2. Traces and logs: the audit trail that redacts nothing becomes the leak with the best search interface. Controlled by redaction at write time - the [trace's second rule](../../12-harness-engineering/11-audit-logging-and-traces.md).
+1. Outputs: the agent's answer carries more than intended - the other tenant's order in a summary, the PII in an "example." Controlled by output validation and [classification-aware routing](../12-harness-engineering/14-data-governance.md).
+2. Traces and logs: the audit trail that redacts nothing becomes the leak with the best search interface. Controlled by redaction at write time - the [trace's second rule](../12-harness-engineering/11-audit-logging-and-traces.md).
 3. Model calls: the context sent to the provider is an egress point - controlled by data classification rules on what may enter a prompt at all, and by provider terms (training, retention, region) that are part of the data policy.
 4. Memory: the store that outlives the session, accumulating what each single request would never be allowed to keep. Controlled by subject-keyed namespaces and the write gate.
 
@@ -32,7 +32,7 @@ An agent aggregates, copies, and repeats - which makes it a remarkably efficient
 The rules that make credential leaks structurally impossible rather than vigilantly avoided:
 
 1. Secrets never enter agent context. The agent never needs the password - it needs the action. The credential lives in the runtime (environment, vault), used by the tool layer; the agent's context carries the tool call, not the key.
-2. Secrets never enter code or the repo. `.env` git-ignored, `.env.example` carrying names only - the repo's own [SECURITY.md](../../SECURITY.md) rules, enforced by pre-commit scanning.
+2. Secrets never enter code or the repo. `.env` git-ignored, `.env.example` carrying names only - the repo's own [SECURITY.md](../SECURITY.md) rules, enforced by pre-commit scanning.
 3. Secrets never enter the trace. If a tool's arguments could carry one, the trace redacts at write - and the tools are designed so they cannot (the credential is injected inside the tool, not passed through it).
 4. The audit: `git log -p` greps for key shapes, secret scanners in CI, and the "who can read this store" question asked of every new store, including the memory.
 
@@ -63,8 +63,8 @@ You can walk any data item through the four paths and name the control at each -
 
 ## References
 
-- [Data governance](../../12-harness-engineering/14-data-governance.md) - classification, egress, erasure
-- [SECURITY.md](../../SECURITY.md) - the repo's own safe-use rules
+- [Data governance](../12-harness-engineering/14-data-governance.md) - classification, egress, erasure
+- [SECURITY.md](../SECURITY.md) - the repo's own safe-use rules
 
 ## Previous and next
 

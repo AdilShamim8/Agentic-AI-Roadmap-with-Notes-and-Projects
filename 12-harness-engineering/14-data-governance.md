@@ -75,8 +75,8 @@ You can write the classification-to-tool routing table for an agent, the residen
 ## References
 
 - Ken Huang, Harness Engineering (researched via the official public companion repository) - classification-aware routing and governance patterns
-- [08 Production, chapter 06](../../08-production/06-governance-and-safety.md) - the governance baseline this extends
+- [08 Production, chapter 06](../08-production/06-governance-and-safety.md) - the governance baseline this extends
 
 ## Previous and next
 
-Previous: [13 Failure isolation and fleets](13-failure-isolation-and-fleets.md). This is the final chapter of module 12 - next is [13 Agent security](../../13-agent-security/), where the harness meets adversarial thinking.
+Previous: [13 Failure isolation and fleets](13-failure-isolation-and-fleets.md). This is the final chapter of module 12 - next is [13 Agent security](../13-agent-security/), where the harness meets adversarial thinking.

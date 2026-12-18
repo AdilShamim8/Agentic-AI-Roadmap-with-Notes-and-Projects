@@ -14,7 +14,7 @@ Estimated time: 1 hour
 
 ## Prerequisites
 
-- [01 Foundations](../../01-foundations/) and [02 LangGraph core](../../02-langgraph-core/)
+- [01 Foundations](../01-foundations/) and [02 LangGraph core](../02-langgraph-core/)
 
 ## Why this matters
 
@@ -48,7 +48,7 @@ The execution plane is where the agent thinks and acts; the control plane is whe
 
 ## The boundary rule
 
-The harness's defining property: expertise proposes, the control plane disposes. When the agent decides to call a tool, the decision is a proposal; the harness checks identity, capability, budget, and approval before anything executes. This is the same rule as [skill security](../../11-agent-skills/15-skill-security.md), generalized: any instruction - from a user, a prompt, a skill, or retrieved content - is advisory until the harness's policy makes it behavior.
+The harness's defining property: expertise proposes, the control plane disposes. When the agent decides to call a tool, the decision is a proposal; the harness checks identity, capability, budget, and approval before anything executes. This is the same rule as [skill security](../11-agent-skills/15-skill-security.md), generalized: any instruction - from a user, a prompt, a skill, or retrieved content - is advisory until the harness's policy makes it behavior.
 
 Three consequences follow:
 
@@ -91,8 +91,8 @@ You can draw the two planes for any agent system, place every control you know o
 
 - Ken Huang, Harness Engineering (Packt) - researched via the official public companion repository; the control-plane framing informs this chapter
 - [The owner's Harness-Engineering repository](https://github.com/AdilShamim8/Harness-Engineering) - advanced material, separate repository
-- [examples/agent_harness_demo.py](../../examples/agent_harness_demo.py) - the two planes, running
+- [examples/agent_harness_demo.py](../examples/agent_harness_demo.py) - the two planes, running
 
 ## Previous and next
 
-Previous: [11 Agent skills](../../11-agent-skills/). Next: [02 Agent identity and least privilege](02-agent-identity-and-least-privilege.md).
+Previous: [11 Agent skills](../11-agent-skills/). Next: [02 Agent identity and least privilege](02-agent-identity-and-least-privilege.md).

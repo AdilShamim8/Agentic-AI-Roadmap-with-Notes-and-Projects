@@ -14,11 +14,11 @@ Estimated time: 45 minutes
 
 ## Prerequisites
 
-- [03 Agents in practice, chapter 04](../../03-agents-in-practice/04-human-in-the-loop.md) and [04 Task contracts](04-task-contracts-and-intent.md)
+- [03 Agents in practice, chapter 04](../03-agents-in-practice/04-human-in-the-loop.md) and [04 Task contracts](04-task-contracts-and-intent.md)
 
 ## Why this matters
 
-The approval gate is where [human-in-the-loop](../../03-agents-in-practice/04-human-in-the-loop.md) becomes harness engineering. LangGraph's `interrupt()` provides the pause primitive; the harness owns the policy around it: which actions gate, who must approve, what happens on timeout, and what the record says. A gate without the record is a speed bump; a gate without a timeout is a stuck task; a gate anyone can clear is not a gate.
+The approval gate is where [human-in-the-loop](../03-agents-in-practice/04-human-in-the-loop.md) becomes harness engineering. LangGraph's `interrupt()` provides the pause primitive; the harness owns the policy around it: which actions gate, who must approve, what happens on timeout, and what the record says. A gate without the record is a speed bump; a gate without a timeout is a stuck task; a gate anyone can clear is not a gate.
 
 ## The gate's anatomy
 
@@ -78,8 +78,8 @@ You can implement a gate whose record answers "who approved this, when, and on w
 
 ## References
 
-- [03 Agents in practice, chapter 04](../../03-agents-in-practice/04-human-in-the-loop.md) - the interrupt/resume primitives this builds on
-- [examples/agent_harness_demo.py](../../examples/agent_harness_demo.py) - the ApprovalGate, tested end to end
+- [03 Agents in practice, chapter 04](../03-agents-in-practice/04-human-in-the-loop.md) - the interrupt/resume primitives this builds on
+- [examples/agent_harness_demo.py](../examples/agent_harness_demo.py) - the ApprovalGate, tested end to end
 
 ## Previous and next
 

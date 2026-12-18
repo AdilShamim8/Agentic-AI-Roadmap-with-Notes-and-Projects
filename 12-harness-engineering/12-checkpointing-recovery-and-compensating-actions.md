@@ -14,7 +14,7 @@ Estimated time: 1 hour
 
 ## Prerequisites
 
-- [02 LangGraph core, chapter 02](../../02-langgraph-core/02-sequential-workflows.md) - the checkpointer mechanics
+- [02 LangGraph core, chapter 02](../02-langgraph-core/02-sequential-workflows.md) - the checkpointer mechanics
 - [10 Runtime steering and cancellation](10-runtime-steering-and-cancellation.md)
 
 ## Why this matters
@@ -78,8 +78,8 @@ You can take any task, classify every effect it can produce, write the compensat
 ## References
 
 - Ken Huang, Harness Engineering (researched via the official public companion repository) - recovery and compensation patterns
-- [08 Production, chapter 04](../../08-production/04-checkpointing-and-durability.md) - durable state mechanics
-- [examples/agent_harness_demo.py](../../examples/agent_harness_demo.py) - checkpoint recovery with the three classes, tested
+- [08 Production, chapter 04](../08-production/04-checkpointing-and-durability.md) - durable state mechanics
+- [examples/agent_harness_demo.py](../examples/agent_harness_demo.py) - checkpoint recovery with the three classes, tested
 
 ## Previous and next
 

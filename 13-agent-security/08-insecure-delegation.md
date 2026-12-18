@@ -14,7 +14,7 @@ Estimated time: 30 minutes
 
 ## Prerequisites
 
-- [07 Multi-agent and A2A](../../07-multi-agent-and-a2a/) and [12 Harness chapter 02](../../12-harness-engineering/02-agent-identity-and-least-privilege.md)
+- [07 Multi-agent and A2A](../07-multi-agent-and-a2a/) and [12 Harness chapter 02](../12-harness-engineering/02-agent-identity-and-least-privilege.md)
 
 ## Why this matters
 
@@ -35,11 +35,11 @@ The rules that make the chain safe:
 1. Credentials narrow at each hop. The delegate receives less authority than the delegator holds - never equal, never more. The "just use my token" convenience is the privilege-laundering bug.
 2. Purpose-bound: the task credential carries its intent (the contract), and the receiving agent's own harness checks it - delegation does not transfer purpose.
 3. Expiring: the credential dies with the task. Long-lived delegation credentials are standing invitations; expiry forces the re-check that catches abuse.
-4. Revocable: the delegator (or an operator) can kill the credential mid-task - and the [quarantine verb](../../12-harness-engineering/10-runtime-steering-and-cancellation.md) extends to delegated work.
+4. Revocable: the delegator (or an operator) can kill the credential mid-task - and the [quarantine verb](../12-harness-engineering/10-runtime-steering-and-cancellation.md) extends to delegated work.
 
 ## The A2A-specific checks
 
-Over a protocol boundary, delegation security is the [card-and-server discipline](../../07-multi-agent-and-a2a/03-a2a-protocol.md): the card advertises capability, the server enforces per-caller authorization. The attack to design against: your agent delegates to a peer, and the peer - compromised or hostile - uses the delegated context to ask your agent for more ("while you are at it, also read tenant B"). The defense: the delegation's scope was fixed at issue; the peer's request for more dies at the scope check, and the request itself is a [violation event](../../12-harness-engineering/11-audit-logging-and-traces.md) in both traces.
+Over a protocol boundary, delegation security is the [card-and-server discipline](../07-multi-agent-and-a2a/03-a2a-protocol.md): the card advertises capability, the server enforces per-caller authorization. The attack to design against: your agent delegates to a peer, and the peer - compromised or hostile - uses the delegated context to ask your agent for more ("while you are at it, also read tenant B"). The defense: the delegation's scope was fixed at issue; the peer's request for more dies at the scope check, and the request itself is a [violation event](../12-harness-engineering/11-audit-logging-and-traces.md) in both traces.
 
 ## Common mistakes
 
@@ -64,8 +64,8 @@ You can draw your delegation graph, and every hop shows who, what, and until whe
 
 ## References
 
-- [07 Multi-agent and A2A](../../07-multi-agent-and-a2a/) - the protocol boundary
-- [Harness identity chapter](../../12-harness-engineering/02-agent-identity-and-least-privilege.md) - the three identity levels
+- [07 Multi-agent and A2A](../07-multi-agent-and-a2a/) - the protocol boundary
+- [Harness identity chapter](../12-harness-engineering/02-agent-identity-and-least-privilege.md) - the three identity levels
 
 ## Previous and next
 

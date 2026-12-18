@@ -41,7 +41,7 @@ flowchart LR
     E -- yes --> X[Execute + log]
 ```
 
-The registry holds grants, not bans. A list of forbidden things fails open the first time someone adds a tool and forgets the list; a list of allowed things fails closed on the same mistake. This is the same direction as [skills' allowed-tools](../../11-agent-skills/15-skill-security.md) - a request, not a grant - and as the MCP server boundary in [04 Tools and MCP](../../04-tools-and-mcp/03-mcp-servers.md).
+The registry holds grants, not bans. A list of forbidden things fails open the first time someone adds a tool and forgets the list; a list of allowed things fails closed on the same mistake. This is the same direction as [skills' allowed-tools](../11-agent-skills/15-skill-security.md) - a request, not a grant - and as the MCP server boundary in [04 Tools and MCP](../04-tools-and-mcp/03-mcp-servers.md).
 
 ## The ambient-authority trap
 
@@ -75,7 +75,7 @@ You can write the grant table for any agent you own, defend each cell, and point
 ## References
 
 - [Harness Engineering research base](https://github.com/PacktPublishing/Harness-Engineering-Design-Patterns) - identity and least-privilege patterns, studied via the official public companion repository
-- [examples/agent_harness_demo.py](../../examples/agent_harness_demo.py) - the deny-by-default registry, tested
+- [examples/agent_harness_demo.py](../examples/agent_harness_demo.py) - the deny-by-default registry, tested
 
 ## Previous and next
 

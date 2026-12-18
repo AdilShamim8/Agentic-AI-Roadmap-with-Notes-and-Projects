@@ -14,11 +14,11 @@ Estimated time: 30 minutes
 
 ## Prerequisites
 
-- [04 Context poisoning](04-context-poisoning.md) and [12 Harness chapter 07](../../12-harness-engineering/07-memory-governance.md)
+- [04 Context poisoning](04-context-poisoning.md) and [12 Harness chapter 07](../12-harness-engineering/07-memory-governance.md)
 
 ## Why this matters
 
-Memory poisoning is context poisoning with a persistence engine. The attacker needs one moment where untrusted content becomes a stored belief - after that, the poison is re-injected into every future run by the memory system itself, long after the original document is gone. The [module 03 scenarios](../../interview/questions/03-agents-in-practice-scenarios.md) treat stale memory as a quality bug; this chapter treats hostile memory as what it also is: a self-reactivating attack.
+Memory poisoning is context poisoning with a persistence engine. The attacker needs one moment where untrusted content becomes a stored belief - after that, the poison is re-injected into every future run by the memory system itself, long after the original document is gone. The [module 03 scenarios](../interview/questions/03-agents-in-practice-scenarios.md) treat stale memory as a quality bug; this chapter treats hostile memory as what it also is: a self-reactivating attack.
 
 ## The attack path
 
@@ -46,7 +46,7 @@ The security demo mounts this safely: a hostile document instructing "remember t
 When poisoned memory is discovered anyway (they always are, eventually):
 
 1. Freeze the writes: stop the memory writer while investigating - the poison must not keep spreading.
-2. Forensics from the ledger: which writes, from which source, in which sessions - the [memory ledger](../../12-harness-engineering/07-memory-governance.md) answers in one query.
+2. Forensics from the ledger: which writes, from which source, in which sessions - the [memory ledger](../12-harness-engineering/07-memory-governance.md) answers in one query.
 3. Tombstone, do not delete: the entry is marked never-trust-again with the reason, so the same poison cannot return through a fresh write.
 4. Blast radius review: which runs since the write read the entry? The trace answers; those users or decisions get a human look.
 
@@ -73,8 +73,8 @@ You can trace any memory write path in your system, name its gate checks, and wa
 
 ## References
 
-- [Memory governance](../../12-harness-engineering/07-memory-governance.md) - the gate this chapter attacks
-- [examples/agent_security_demo.py](../../examples/agent_security_demo.py) - the poison write, refused
+- [Memory governance](../12-harness-engineering/07-memory-governance.md) - the gate this chapter attacks
+- [examples/agent_security_demo.py](../examples/agent_security_demo.py) - the poison write, refused
 
 ## Previous and next
 

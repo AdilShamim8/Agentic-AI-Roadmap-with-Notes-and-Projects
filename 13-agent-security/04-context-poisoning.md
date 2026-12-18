@@ -59,7 +59,7 @@ You can trace any load-bearing claim in an agent's output to its context item an
 
 ## References
 
-- [Context trust and provenance](../../12-harness-engineering/06-context-trust-and-provenance.md)
+- [Context trust and provenance](../12-harness-engineering/06-context-trust-and-provenance.md)
 - [11 Output validation](11-output-validation.md) - the marking layer
 
 ## Previous and next

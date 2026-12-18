@@ -14,7 +14,7 @@ Estimated time: 45 minutes
 
 ## Prerequisites
 
-- [02 LangGraph core, chapter 05](../../02-langgraph-core/05-iterative-workflows.md) - the loop and its recursion cap
+- [02 LangGraph core, chapter 05](../02-langgraph-core/05-iterative-workflows.md) - the loop and its recursion cap
 
 ## Why this matters
 
@@ -54,7 +54,7 @@ Budgets from vibes are either decorative (10x too high) or cruel (stop every run
 
 ## Independent exercise
 
-Take the [minimal agent demo](../../examples/minimal_agent_demo.py) and add a token budget: estimate tokens per message (4 characters per token is close enough for a demo), stop at 500, and report what the run was doing when it stopped. Then deliberately craft an input that trips it, and write the exhaustion message a user should see.
+Take the [minimal agent demo](../examples/minimal_agent_demo.py) and add a token budget: estimate tokens per message (4 characters per token is close enough for a demo), stop at 500, and report what the run was doing when it stopped. Then deliberately craft an input that trips it, and write the exhaustion message a user should see.
 
 ## Retrieval questions
 
@@ -70,7 +70,7 @@ You can name, for every agent you own, its three budgets, their evidence-based v
 ## References
 
 - Ken Huang, Harness Engineering (researched via the official public companion repository) - capability budgets pattern
-- [examples/agent_harness_demo.py](../../examples/agent_harness_demo.py) - all three budgets enforced, exhaustion tested
+- [examples/agent_harness_demo.py](../examples/agent_harness_demo.py) - all three budgets enforced, exhaustion tested
 
 ## Previous and next
 

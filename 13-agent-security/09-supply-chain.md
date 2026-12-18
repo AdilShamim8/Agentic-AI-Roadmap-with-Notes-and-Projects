@@ -14,7 +14,7 @@ Estimated time: 30 minutes
 
 ## Prerequisites
 
-- [11 Agent Skills, chapter 15](../../11-agent-skills/15-skill-security.md) and [04 Tools and MCP, chapter 05](../../04-tools-and-mcp/05-tool-discovery-and-registries.md)
+- [11 Agent Skills, chapter 15](../11-agent-skills/15-skill-security.md) and [04 Tools and MCP, chapter 05](../04-tools-and-mcp/05-tool-discovery-and-registries.md)
 
 ## Why this matters
 
@@ -23,8 +23,8 @@ Your agent runs code and follows instructions that come from outside your codeba
 ## The three chains
 
 1. Packages: the classic. Lockfiles, hashes, minimal dependency trees, and updates reviewed rather than auto-merged. The agent angle: your dependencies' dependencies see everything your process sees.
-2. Skills: expertise as an attack vector - the [skills' four defenses](../../11-agent-skills/15-skill-security.md) (provenance, validation, scoping, audit) are the mitigation, because a hostile skill's moves are instruction injection (tier-4 quarantine applies) plus script execution (the allowlist applies).
-3. MCP servers: shared tool infrastructure with ambient authority - the server holds real credentials and answers every capable client. Version pinning, contract tests, and per-consumer scopes ([chapter 05 of module 04](../../04-tools-and-mcp/05-tool-discovery-and-registries.md)) are the mitigation; a server you cannot pin is a server you cannot trust.
+2. Skills: expertise as an attack vector - the [skills' four defenses](../11-agent-skills/15-skill-security.md) (provenance, validation, scoping, audit) are the mitigation, because a hostile skill's moves are instruction injection (tier-4 quarantine applies) plus script execution (the allowlist applies).
+3. MCP servers: shared tool infrastructure with ambient authority - the server holds real credentials and answers every capable client. Version pinning, contract tests, and per-consumer scopes ([chapter 05 of module 04](../04-tools-and-mcp/05-tool-discovery-and-registries.md)) are the mitigation; a server you cannot pin is a server you cannot trust.
 
 ## The pre-installation checklist
 
@@ -33,11 +33,11 @@ Before any skill, server, or package joins an agent:
 1. Provenance: who publishes it, where, since when? A name that differs by one character from a known one (dataset-quality-auditing) is a typosquat until proven otherwise.
 2. Inventory: what does it actually do - scripts read line by line, descriptions compared to behavior, network and filesystem access listed? For packages: the dependency diff, not just the top-level name.
 3. Scope: what will it be allowed to touch, granted where? If it needs everything, it needs a second look.
-4. Blast radius if malicious: run the [harness chapter 02 exercise](../../12-harness-engineering/02-agent-identity-and-least-privilege.md) for the newcomer specifically.
+4. Blast radius if malicious: run the [harness chapter 02 exercise](../12-harness-engineering/02-agent-identity-and-least-privilege.md) for the newcomer specifically.
 
 ## The typosquat demonstration
 
-The [skills runtime](../../examples/skill_runtime_demo.py) already contains the safe version of this attack: its tests include a deliberately malformed skill rejected at discovery - name does not match directory. The hostile version differs only in intent: a validly-named, well-formed skill whose body quietly instructs exfiltration. The defense that catches both is the same: validation gates entry, the tier system bounds what instructions can authorize, the execution policy denies un-granted scripts - and the audit trail shows what loaded, when.
+The [skills runtime](../examples/skill_runtime_demo.py) already contains the safe version of this attack: its tests include a deliberately malformed skill rejected at discovery - name does not match directory. The hostile version differs only in intent: a validly-named, well-formed skill whose body quietly instructs exfiltration. The defense that catches both is the same: validation gates entry, the tier system bounds what instructions can authorize, the execution policy denies un-granted scripts - and the audit trail shows what loaded, when.
 
 ## Common mistakes
 
@@ -62,9 +62,9 @@ Your admission process for new skills, servers, and packages is the checklist, i
 
 ## References
 
-- [Skill security](../../11-agent-skills/15-skill-security.md) - the four defenses, in depth
-- [Skill registries](../../11-agent-skills/12-skill-registries.md) - the review machinery
-- [SECURITY.md](../../SECURITY.md) - this repo's own rules
+- [Skill security](../11-agent-skills/15-skill-security.md) - the four defenses, in depth
+- [Skill registries](../11-agent-skills/12-skill-registries.md) - the review machinery
+- [SECURITY.md](../SECURITY.md) - this repo's own rules
 
 ## Previous and next
 
