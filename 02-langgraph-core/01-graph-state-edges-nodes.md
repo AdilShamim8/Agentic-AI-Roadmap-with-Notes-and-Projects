@@ -19,6 +19,19 @@ By the end of this chapter, you will be able to:
 
 - [01 Foundations](../01-foundations/)
 
+## State through the graph
+
+```mermaid
+flowchart LR
+    S0["State in"] --> N1["Node A
+reads, writes"]
+    N1 --> E["Edge
+maybe conditional"]
+    E --> N2["Node B"]
+    N2 --> S1["State out
+merged by reducers"]
+```
+
 ## Conceptual foundation
 
 LangGraph's core abstraction is the StateGraph. A StateGraph is a directed graph where each node is a Python function that reads part of the state and returns a partial state update, and each edge is a routing decision. The graph has a single shared state object that flows through it; nodes do not pass arguments to each other directly, they read and write the shared state. This is the single most important mental model: LangGraph is a state machine powered by LLMs.
