@@ -17,6 +17,20 @@ Estimated time: 2 hours
 
 - [04 Tools and MCP](../04-tools-and-mcp/)
 
+## The ReAct loop
+
+```mermaid
+flowchart LR
+    Q["Question"] --> R1["Reason
+what do I need?"]
+    R1 --> ACT["Act
+call a tool"]
+    ACT --> OBS["Observe
+the result"]
+    OBS --> R1
+    OBS -->|enough evidence| A["Answer"]
+```
+
 ## Conceptual foundation
 
 ReAct (Reason + Act) is the foundational agent pattern, introduced in a 2022 paper by Yao et al. The idea is simple: the LLM reasons about what to do, takes an action (calls a tool), observes the result, and repeats until it can answer. The reasoning is explicit - the model writes out its thinking before each tool call - which makes the agent's behavior inspectable and debuggable.
