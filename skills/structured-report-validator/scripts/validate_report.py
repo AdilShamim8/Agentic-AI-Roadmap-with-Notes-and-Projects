@@ -87,7 +87,7 @@ def validate(path: str) -> dict[str, object]:
 def _section(text: str, name: str) -> str | None:
     """Return the body of the first heading whose title matches name."""
     pattern = re.compile(
-        rf"^#{1,6}\s+{re.escape(name)}\s*$", re.IGNORECASE | re.MULTILINE
+        rf"^#{{1,6}}\s+{re.escape(name)}\s*$", re.IGNORECASE | re.MULTILINE
     )
     match = pattern.search(text)
     if match is None:
