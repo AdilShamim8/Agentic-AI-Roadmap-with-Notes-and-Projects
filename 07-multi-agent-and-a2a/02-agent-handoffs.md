@@ -17,6 +17,19 @@ Estimated time: 2 hours
 
 - [01 Multi-agent architectures](01-multi-agent-architectures.md)
 
+## The seam contract
+
+```mermaid
+sequenceDiagram
+    participant A as Sender agent
+    participant S as Brief node
+    participant B as Receiver agent
+    A->>S: task done so far
+    S->>S: write brief (facts, open items)
+    S->>B: handoff payload
+    B->>B: assumes nothing, checks brief
+```
+
 ## Conceptual foundation
 
 A handoff is the moment when one agent passes control to another. The handoff has three parts: the trigger (when to hand off), the context (what to pass), and the recovery (what to do if the handoff fails). All three must be designed explicitly; leaving any to chance produces failures.
