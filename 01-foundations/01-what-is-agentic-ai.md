@@ -19,6 +19,21 @@ By the end of this chapter, you will be able to:
 
 This chapter can be read standalone. No prior LangGraph or LangChain knowledge is required.
 
+## The spectrum, in one diagram
+
+```mermaid
+flowchart LR
+    C["Chain
+step output feeds the next
+author fixes the order"] --> W["Workflow
+branch points chosen in advance
+author owns control flow"]
+    W --> A["Agent
+model chooses the next step
+model owns control flow"]
+    A -.->|who decides?| Q["who decides the next step?"]
+```
+
 ## Conceptual foundation
 
 The word "agent" gets used to mean at least four different things in 2026: a chatbot that calls a function, a multi-step LLM pipeline, an LLM that decides which tool to call in a loop, and a fully autonomous system that pursues a goal over hours or days. These are not the same thing, and the confusion costs real engineering time. When someone says "we are building an agent," the first question a senior engineer asks is: which of those four?
