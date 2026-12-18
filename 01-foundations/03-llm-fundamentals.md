@@ -19,6 +19,20 @@ By the end of this chapter, you will be able to:
 
 - [01 What is agentic AI](01-what-is-agentic-ai.md)
 
+## The generation pipeline
+
+```mermaid
+flowchart LR
+    T["Tokens
+the unit the model reads"] --> C["Context window
+what fits in one call"]
+    C --> P["Next-token prediction
+probabilities over the vocabulary"]
+    P --> S["Sampling
+temperature picks the shape"]
+    S --> O["Output text"]
+```
+
 ## Conceptual foundation
 
 An agent engineer does not need to know how a transformer works, does not need to have read the attention paper, and does not need to be able to train a model. What they need is a working mental model of the LLM as a black box with specific, knowable properties: how it consumes input, how it produces output, how it fails, and what it costs. This chapter builds that mental model.
