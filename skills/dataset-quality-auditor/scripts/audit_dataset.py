@@ -69,8 +69,10 @@ def audit(path: str) -> dict[str, object]:
     empty_pct = 100.0 * rows_with_empty / len(data)
     empty_check: dict[str, str] = {"check": "empty_fields", "result": "pass",
                                    "detail": f"{rows_with_empty} rows have empty fields ({empty_pct:.1f} percent)"}
-    if empty_pct > WARNING_PCT and severity != "blocker":
-        severity = "warning"
+    if empty_pct > WARNING_PCT:
+        empty_check["result"] = "warning"
+        if severity != "blocker":
+            severity = "warning"
     checks.append(empty_check)
 
     # Duplicate rows.
@@ -84,8 +86,10 @@ def audit(path: str) -> dict[str, object]:
     dup_pct = 100.0 * dupes / len(data)
     dup_check: dict[str, str] = {"check": "duplicate_rows", "result": "pass",
                                  "detail": f"{dupes} duplicate rows ({dup_pct:.1f} percent)"}
-    if dup_pct > WARNING_PCT and severity != "blocker":
-        severity = "warning"
+    if dup_pct > WARNING_PCT:
+        dup_check["result"] = "warning"
+        if severity != "blocker":
+            severity = "warning"
     checks.append(dup_check)
 
     # Type drift: mixed numeric/text within a column (excluding empties).
