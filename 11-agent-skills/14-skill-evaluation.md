@@ -14,7 +14,7 @@ Estimated time: 1 hour
 
 ## Prerequisites
 
-- [06 Evals and observability](../../06-evals-and-observability/) - this chapter applies that discipline to skills
+- [06 Evals and observability](../06-evals-and-observability/) - this chapter applies that discipline to skills
 
 ## Why this matters
 
@@ -73,8 +73,8 @@ You can build a keyless activation-and-execution eval suite for a skills registr
 
 ## References
 
-- [Golden datasets](../../06-evals-and-observability/02-golden-datasets.md) - the recipe applied here
-- [examples/tests/test_skill_runtime.py](../../examples/tests/test_skill_runtime.py) - the executable version
+- [Golden datasets](../06-evals-and-observability/02-golden-datasets.md) - the recipe applied here
+- [examples/tests/test_skill_runtime.py](../examples/tests/test_skill_runtime.py) - the executable version
 
 ## Previous and next
 

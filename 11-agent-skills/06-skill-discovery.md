@@ -22,7 +22,7 @@ Discovery is the runtime's boot process for expertise: walk the registry directo
 
 ## The scan, concretely
 
-The runtime in this repository implements it in a few moves ([examples/skill_runtime_demo.py](../../examples/skill_runtime_demo.py)):
+The runtime in this repository implements it in a few moves ([examples/skill_runtime_demo.py](../examples/skill_runtime_demo.py)):
 
 1. For each subdirectory of the skills root, look for `SKILL.md`. Missing file: the directory is not a skill; log it and continue.
 2. Split the YAML frontmatter from the Markdown body. Malformed YAML: validation failure.
@@ -58,7 +58,7 @@ The runtime here rejects with the specific rule in the error ("name must match d
 
 ## Independent exercise
 
-Point the runtime's discovery at a copy of [skills/](../../skills/) with one skill broken on purpose (rename the directory, keep the frontmatter). Predict the index size before running, then check the error message names the rule that failed. Restore, and note what you would add to CI so this breakage can never deploy.
+Point the runtime's discovery at a copy of [skills/](../skills/) with one skill broken on purpose (rename the directory, keep the frontmatter). Predict the index size before running, then check the error message names the rule that failed. Restore, and note what you would add to CI so this breakage can never deploy.
 
 ## Retrieval questions
 
@@ -74,7 +74,7 @@ You can implement a spec-validated discovery scan from memory, and defend the re
 ## References
 
 - [Agent Skills specification](https://agentskills.io/specification.md) - validation rules implemented here
-- [examples/skill_runtime_demo.py](../../examples/skill_runtime_demo.py) - the scan, tested
+- [examples/skill_runtime_demo.py](../examples/skill_runtime_demo.py) - the scan, tested
 
 ## Previous and next
 

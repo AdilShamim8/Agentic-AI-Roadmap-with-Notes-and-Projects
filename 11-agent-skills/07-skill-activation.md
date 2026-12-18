@@ -49,7 +49,7 @@ Implementation notes that matter:
 
 ## Worked example
 
-In this repository's runtime, activation is a function call with a log line the tests assert on: activating the [repository quality reviewer](../../skills/repository-quality-reviewer/SKILL.md) for a request returns its body and appends `activated repository-quality-reviewer` to the trace. The test for "activation is recorded" is three lines - and it is the test that makes every future behavior question answerable.
+In this repository's runtime, activation is a function call with a log line the tests assert on: activating the [repository quality reviewer](../skills/repository-quality-reviewer/SKILL.md) for a request returns its body and appends `activated repository-quality-reviewer` to the trace. The test for "activation is recorded" is three lines - and it is the test that makes every future behavior question answerable.
 
 ## Common mistakes
 
@@ -75,7 +75,7 @@ Given a bug report that says "the agent used the wrong rubric last Tuesday", you
 ## References
 
 - [Agent Skills specification](https://agentskills.io/specification.md)
-- [examples/skill_runtime_demo.py](../../examples/skill_runtime_demo.py) - activation with the logged event
+- [examples/skill_runtime_demo.py](../examples/skill_runtime_demo.py) - activation with the logged event
 
 ## Previous and next
 

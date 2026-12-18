@@ -22,7 +22,7 @@ One engineer's skills directory is personal; a team's is infrastructure. The mom
 
 ## Registry shapes
 
-- The directory registry: a git repository of skill directories; runtimes discover by pointing at a clone. The simplest and most common - this repository's [skills/](../../skills/) is exactly this shape. Distribution is `git pull`; versioning is commits and tags; review is pull requests.
+- The directory registry: a git repository of skill directories; runtimes discover by pointing at a clone. The simplest and most common - this repository's [skills/](../skills/) is exactly this shape. Distribution is `git pull`; versioning is commits and tags; review is pull requests.
 - The packaged registry: skills distributed as archives (or installed via package managers), installed into a local directory by name and version. Adds install/upgrade semantics; right when skills come from outside the organization.
 - The service registry: an index service runtimes query, returning metadata and a content location. Needed at fleet scale with central policy; overkill below that.
 
@@ -73,7 +73,7 @@ You can stand up a directory registry with validation in CI and an admission pol
 
 ## References
 
-- [skills/](../../skills/) - a working directory registry with tests
+- [skills/](../skills/) - a working directory registry with tests
 - [Harness engineering](../12-harness-engineering/) - fleet-scale policy for what registries feed
 
 ## Previous and next

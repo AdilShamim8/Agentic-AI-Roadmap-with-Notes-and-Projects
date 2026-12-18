@@ -42,7 +42,7 @@ flowchart TD
 
 ## Worked example
 
-The five skills in [skills/](../../skills/) are written to the portable core plus a constrained layer: their scripts use the Python standard library only, so the compatibility declaration is minimal ("Requires Python 3.10+"). They could run anywhere a spec-compatible runtime can execute Python - the standard-library-only rule is what buys that, at the cost of writing a CSV audit without pandas. That cost is the portability trade made explicit.
+The five skills in [skills/](../skills/) are written to the portable core plus a constrained layer: their scripts use the Python standard library only, so the compatibility declaration is minimal ("Requires Python 3.10+"). They could run anywhere a spec-compatible runtime can execute Python - the standard-library-only rule is what buys that, at the cost of writing a CSV audit without pandas. That cost is the portability trade made explicit.
 
 ## Common mistakes
 

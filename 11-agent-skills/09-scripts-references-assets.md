@@ -38,7 +38,7 @@ A skill script is executable code the agent runs as a step. Its contract, learne
 - Errors as output, not traces: a missing file or malformed input produces a readable error the agent can act on ("Error: file has no header row"), not a stack trace the agent must parse.
 - Safe by construction: it touches its arguments and temporary files only. A skill script that deletes, writes outside its working directory, or calls the network is a supply-chain problem wearing a helper's clothes (chapter 15).
 
-The repository's [audit_dataset.py](../../skills/dataset-quality-auditor/scripts/audit_dataset.py) follows the contract: standard library only, one file argument, JSON report on stdout, and structured errors for malformed input.
+The repository's [audit_dataset.py](../skills/dataset-quality-auditor/scripts/audit_dataset.py) follows the contract: standard library only, one file argument, JSON report on stdout, and structured errors for malformed input.
 
 ## References: the load discipline
 
@@ -54,7 +54,7 @@ Assets are consumed, not read: a report template the agent fills in, a schema it
 
 ## Worked example
 
-The [technical documentation generator](../../skills/technical-documentation-generator/SKILL.md) uses all three correctly: the body carries the writing procedure; `assets/report-template.md` is the fill-in skeleton the output must match; `references/style-rules.md` holds the formatting detail loaded only when the writer hits an ambiguous case. The template could have been inline in the body - and then every edit to the template would change every activation's context cost, and the git history would entangle procedure changes with template changes.
+The [technical documentation generator](../skills/technical-documentation-generator/SKILL.md) uses all three correctly: the body carries the writing procedure; `assets/report-template.md` is the fill-in skeleton the output must match; `references/style-rules.md` holds the formatting detail loaded only when the writer hits an ambiguous case. The template could have been inline in the body - and then every edit to the template would change every activation's context cost, and the git history would entangle procedure changes with template changes.
 
 ## Common mistakes
 
@@ -80,7 +80,7 @@ Given a skill and a highlighted sentence, you can name where it belongs and what
 ## References
 
 - [Agent Skills specification - optional directories](https://agentskills.io/specification.md)
-- The five [example skills](../../skills/) - each exercising the full layout
+- The five [example skills](../skills/) - each exercising the full layout
 
 ## Previous and next
 

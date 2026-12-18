@@ -14,7 +14,7 @@ Estimated time: 1 hour
 
 ## Prerequisites
 
-- [01 What is agentic AI](../../01-foundations/01-what-is-agentic-ai.md) and [04 Tools and MCP, chapter 01](../../04-tools-and-mcp/01-tool-design.md)
+- [01 What is agentic AI](../01-foundations/01-what-is-agentic-ai.md) and [04 Tools and MCP, chapter 01](../04-tools-and-mcp/01-tool-design.md)
 
 ## Why this matters
 
@@ -78,8 +78,8 @@ You can classify a given need into the right mechanism and defend the choice by 
 ## References
 
 - [Agent Skills specification](https://agentskills.io/specification.md) - the format this module implements
-- The five example skills in [skills/](../../skills/) - one per pattern this chapter distinguishes
+- The five example skills in [skills/](../skills/) - one per pattern this chapter distinguishes
 
 ## Previous and next
 
-Previous: [Module 04 Tools and MCP](../../04-tools-and-mcp/). Next: [02 Skill directory structure](02-skill-directory-structure.md).
+Previous: [Module 04 Tools and MCP](../04-tools-and-mcp/). Next: [02 Skill directory structure](02-skill-directory-structure.md).

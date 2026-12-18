@@ -44,7 +44,7 @@ flowchart TD
 
 ## Worked example
 
-The runtime's selection, tested in [examples/tests/test_skill_runtime.py](../../examples/tests/test_skill_runtime.py):
+The runtime's selection, tested in [examples/tests/test_skill_runtime.py](../examples/tests/test_skill_runtime.py):
 
 - "Please check this CSV for problems" selects `dataset-quality-auditor` (check, csv, problems against its description triggers).
 - "Organize my research sources by topic" selects `research-source-organizer`.
@@ -77,7 +77,7 @@ You can implement keyword selection with the three-outcome protocol, and you can
 ## References
 
 - [Agent Skills specification](https://agentskills.io/specification.md)
-- [examples/skill_runtime_demo.py](../../examples/skill_runtime_demo.py) - selection implemented and tested
+- [examples/skill_runtime_demo.py](../examples/skill_runtime_demo.py) - selection implemented and tested
 
 ## Previous and next
 

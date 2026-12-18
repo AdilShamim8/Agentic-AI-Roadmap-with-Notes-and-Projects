@@ -50,7 +50,7 @@ flowchart LR
 
 ## Worked example
 
-In this repository, the natural composition: the [technical documentation generator](../../skills/technical-documentation-generator/SKILL.md) generating a report for a repository, then the [structured report validator](../../skills/structured-report-validator/SKILL.md) checking it. The composition is by reference in the runtime demo - the generator's output is validated as a step, both activations appear in the trace, and if the validator rejects the report, the failure names both skills. That trace is what you show the user when they ask "why did it say my report was malformed".
+In this repository, the natural composition: the [technical documentation generator](../skills/technical-documentation-generator/SKILL.md) generating a report for a repository, then the [structured report validator](../skills/structured-report-validator/SKILL.md) checking it. The composition is by reference in the runtime demo - the generator's output is validated as a step, both activations appear in the trace, and if the validator rejects the report, the failure names both skills. That trace is what you show the user when they ask "why did it say my report was malformed".
 
 ## Common mistakes
 
@@ -75,7 +75,7 @@ You can compose two skills with a failure protocol that names the failing hop, a
 
 ## References
 
-- The composed pair in [skills/](../../skills/) - generator and validator
+- The composed pair in [skills/](../skills/) - generator and validator
 - [Harness engineering](../12-harness-engineering/) - where composition boundaries become permission boundaries
 
 ## Previous and next

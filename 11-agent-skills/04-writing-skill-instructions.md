@@ -36,7 +36,7 @@ Weak version, from a hypothetical data-auditing skill:
 
 Nothing is checkable: "good" is undefined, "fix" contradicts an auditor's role, and "write up" has no shape. An agent reading this improvises all three - differently each time.
 
-Strong version, condensed from the real [dataset-quality-auditor](../../skills/dataset-quality-auditor/SKILL.md):
+Strong version, condensed from the real [dataset-quality-auditor](../skills/dataset-quality-auditor/SKILL.md):
 
 > 1. Confirm the file exists and is readable; if not, say so and stop.
 > 2. Run `scripts/audit_dataset.py <file>`; read its JSON report.
@@ -77,7 +77,7 @@ A user can execute your skill body, cold, without asking you a single clarifying
 ## References
 
 - [Agent Skills specification - body content](https://agentskills.io/specification.md)
-- [skills/structured-report-validator/SKILL.md](../../skills/structured-report-validator/SKILL.md) - a body written to these rules
+- [skills/structured-report-validator/SKILL.md](../skills/structured-report-validator/SKILL.md) - a body written to these rules
 
 ## Previous and next
 

@@ -55,7 +55,7 @@ Three properties to check before shipping any description:
 
 ## Validation
 
-The specification ships a reference validator (`skills-ref validate ./my-skill`). The runtime in this repository implements the same checks in Python ([examples/skill_runtime_demo.py](../../examples/skill_runtime_demo.py)): name pattern, name-equals-directory, description presence and length, and metadata types. Run it in CI; a skill that fails validation should fail the build, because an invalid skill is invisible to strict runtimes and ambiguously visible to lenient ones - the worst of both.
+The specification ships a reference validator (`skills-ref validate ./my-skill`). The runtime in this repository implements the same checks in Python ([examples/skill_runtime_demo.py](../examples/skill_runtime_demo.py)): name pattern, name-equals-directory, description presence and length, and metadata types. Run it in CI; a skill that fails validation should fail the build, because an invalid skill is invisible to strict runtimes and ambiguously visible to lenient ones - the worst of both.
 
 ## Common mistakes
 
@@ -82,7 +82,7 @@ You can write a routing-quality description for any skill in one pass, and read 
 ## References
 
 - [Agent Skills specification - SKILL.md format](https://agentskills.io/specification.md)
-- The five [example skills](../../skills/) - each frontmatter written to this standard
+- The five [example skills](../skills/) - each frontmatter written to this standard
 
 ## Previous and next
 

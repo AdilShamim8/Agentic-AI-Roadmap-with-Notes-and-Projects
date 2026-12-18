@@ -56,7 +56,7 @@ The runtime in this repository exposes each skill's metadata, and its tests asse
 
 ## Independent exercise
 
-Take one of the five skills in [skills/](../../skills/) and draft version 1.1.0: add one capability to its body, bump the metadata, and write the three-line changelog entry stating what changed and which consumers (composed skills, evals) should check themselves against it.
+Take one of the five skills in [skills/](../skills/) and draft version 1.1.0: add one capability to its body, bump the metadata, and write the three-line changelog entry stating what changed and which consumers (composed skills, evals) should check themselves against it.
 
 ## Retrieval questions
 

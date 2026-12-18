@@ -56,7 +56,7 @@ File references stay one level deep from SKILL.md (link to `references/REFERENCE
 
 ## Worked example
 
-The repository's [dataset quality auditor](../../skills/dataset-quality-auditor/SKILL.md) shows the full shape:
+The repository's [dataset quality auditor](../skills/dataset-quality-auditor/SKILL.md) shows the full shape:
 
 - `SKILL.md` - frontmatter, when to activate, the audit procedure, and the severity definitions (the body the agent loads).
 - `scripts/audit_dataset.py` - the deterministic checks: empty fields, duplicate rows, type drift, schema conformance. The agent runs it rather than eyeballing 500 rows.
@@ -73,7 +73,7 @@ An agent auditing a CSV loads the body (small), runs the script (exact), and ope
 
 ## Independent exercise
 
-Take the [structured report validator](../../skills/structured-report-validator/SKILL.md) and restructure it wrongly on purpose: move its script inline into the body, merge its references in, and note the resulting line count. Then restore it and write two sentences on what the restore changed about when each part loads.
+Take the [structured report validator](../skills/structured-report-validator/SKILL.md) and restructure it wrongly on purpose: move its script inline into the body, merge its references in, and note the resulting line count. Then restore it and write two sentences on what the restore changed about when each part loads.
 
 ## Retrieval questions
 
@@ -89,7 +89,7 @@ Given a 900-line "skill" written as one document, you can partition it into body
 ## References
 
 - [Agent Skills specification - directory structure](https://agentskills.io/specification.md)
-- [skills/](../../skills/) - five working skills in the spec layout
+- [skills/](../skills/) - five working skills in the spec layout
 
 ## Previous and next
 

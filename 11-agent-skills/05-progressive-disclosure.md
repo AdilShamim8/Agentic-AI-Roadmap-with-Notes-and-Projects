@@ -37,7 +37,7 @@ The design discipline falls out of the numbers: the description must be complete
 
 ## Worked example: the token arithmetic
 
-Take the repository's five skills. Loading everything (bodies plus references plus scripts as text) would cost on the order of ten thousand tokens. With progressive disclosure, a request that matches only the [research source organizer](../../skills/research-source-organizer/SKILL.md) pays: five descriptions at discovery (about 500 tokens), one body at activation (a few hundred), and one reference file only if the request is about citation formats. The other four skills cost nothing beyond their index lines.
+Take the repository's five skills. Loading everything (bodies plus references plus scripts as text) would cost on the order of ten thousand tokens. With progressive disclosure, a request that matches only the [research source organizer](../skills/research-source-organizer/SKILL.md) pays: five descriptions at discovery (about 500 tokens), one body at activation (a few hundred), and one reference file only if the request is about citation formats. The other four skills cost nothing beyond their index lines.
 
 The failure mode to internalize: a skill whose body contains its reference material saves a stage-3 load and pays it on every activation - across a month of traffic, that trade is almost always wrong for anything the procedure does not need every time.
 
@@ -49,7 +49,7 @@ The failure mode to internalize: a skill whose body contains its reference mater
 
 ## Independent exercise
 
-Instrument the runtime in [examples/skill_runtime_demo.py](../../examples/skill_runtime_demo.py) mentally (or by adding a counter): log what loads at each stage for the request "check this CSV for problems and organize my sources". Predict the stage-2 loads before running - if you predicted two, note what in the two descriptions made both match, and fix the overlap.
+Instrument the runtime in [examples/skill_runtime_demo.py](../examples/skill_runtime_demo.py) mentally (or by adding a counter): log what loads at each stage for the request "check this CSV for problems and organize my sources". Predict the stage-2 loads before running - if you predicted two, note what in the two descriptions made both match, and fix the overlap.
 
 ## Retrieval questions
 
