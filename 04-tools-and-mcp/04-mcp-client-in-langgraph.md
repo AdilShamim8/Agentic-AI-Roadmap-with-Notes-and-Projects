@@ -18,6 +18,18 @@ Estimated time: 2 hours
 - [03 MCP servers](03-mcp-servers.md)
 - [01 Conversational agents](../03-agents-in-practice/01-conversational-agents.md)
 
+## The adapter boundary
+
+```mermaid
+flowchart LR
+    A["LangGraph agent
+binds native tools"] --> AD["MCP adapter
+discriptors to native schemas"]
+    AD -->|MCP protocol| S["MCP server"]
+    S -->|structured result| AD
+    AD --> A
+```
+
 ## Conceptual foundation
 
 `langchain-mcp-adapters` is the bridge between MCP servers and LangGraph agents. It provides `MultiServerMCPClient`, an async context manager that connects to one or more MCP servers, lists their tools, and returns them as LangChain `Tool` objects that you can pass to `create_react_agent` or use in a custom StateGraph.
