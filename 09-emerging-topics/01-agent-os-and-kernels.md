@@ -16,6 +16,19 @@ Estimated time: 1 hour
 
 - [08 Production](../08-production/)
 
+## The substrate layers
+
+```mermaid
+flowchart TD
+    AP["Applications
+agents that do work"] --> AR["Agent runtimes
+loop, state, checkpoint"]
+    AR --> PR["Protocols
+MCP tools, A2A peers"]
+    PR --> OS["The OS-like substrate
+identity, memory, sandboxing, observability"]
+```
+
 ## Conceptual foundation
 
 Today, every agent framework reimplements the same primitives: scheduling (when does an agent run), memory (how does it persist state), permissions (what can it access), IPC (how do agents communicate). These are the same primitives an operating system provides for processes. The natural trajectory is for these primitives to be extracted into a shared runtime - an "agent OS" - that frameworks build on top of.
