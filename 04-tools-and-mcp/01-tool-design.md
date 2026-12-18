@@ -17,6 +17,20 @@ Estimated time: 2 hours
 
 - [01 Conversational agents](../03-agents-in-practice/01-conversational-agents.md)
 
+## The schema is the interface
+
+```mermaid
+flowchart LR
+    M["Model"] -- "reads only name,
+description, schema" --> T["Tool boundary"]
+    T --> F["Function code"]
+    F -- "structured result" --> M
+    X["Prompt advice
+'start with'"] -.->|advisory| M
+    G["Grant
+registry"] -.->|enforces| T
+```
+
 ## Conceptual foundation
 
 Tool design is the most underrated skill in agent engineering. The model is only as good as the tools it can call, and a badly designed tool will produce failures no matter how good the model is. The mistake most engineers make is treating tools as functions - documenting what they do and how to call them. Tools are not functions; they are prompts. The tool description is a prompt that tells the LLM when to use the tool. The tool schema is a prompt that tells the LLM how to call it. Both must be designed with the same care as a system prompt.

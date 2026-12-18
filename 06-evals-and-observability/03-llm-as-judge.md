@@ -17,6 +17,17 @@ Estimated time: 2 hours
 
 - [02 Golden datasets](02-golden-datasets.md)
 
+## Judge and calibration
+
+```mermaid
+flowchart LR
+    OUT["Outputs to judge"] --> J["Judge with rubric"]
+    J --> SC["Scores"]
+    HU["Human-graded sample"] -.->|compare| SC
+    SC -->|disagree| FIX["Fix rubric, re-run"]
+    SC -->|agree| TR["Trust, with drift watch"]
+```
+
 ## Conceptual foundation
 
 LLM-as-judge is the pattern of using an LLM to evaluate the output of another LLM. It is the only practical way to evaluate open-ended outputs (answer quality, writing quality, tone) at scale. Rule-based evaluators cannot judge whether an answer is "helpful"; LLM-as-judge can.

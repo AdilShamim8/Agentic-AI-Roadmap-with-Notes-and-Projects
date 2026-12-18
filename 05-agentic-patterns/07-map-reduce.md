@@ -18,6 +18,17 @@ Estimated time: 1 hour
 - [03 Parallel workflows](../02-langgraph-core/03-parallel-workflows.md)
 - [01 ReAct](01-react.md)
 
+## Map-reduce over items
+
+```mermaid
+flowchart LR
+    IN["Input items"] -->|one Send each| MAP["Workers"]
+    MAP --> OUT["Partial results"]
+    OUT --> RED["Reducer
+merge, keep failures per item"]
+    RED --> SYN["Single synthesis"]
+```
+
 ## Conceptual foundation
 
 Map-reduce is the pattern for batch processing. You have N items (N documents to summarize, N emails to classify, N code files to review). You "map" by processing each item independently (often in parallel), then "reduce" by aggregating the results.

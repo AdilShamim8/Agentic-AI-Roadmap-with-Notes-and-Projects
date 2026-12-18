@@ -20,6 +20,19 @@ By the end of this chapter, you will be able to:
 - [03 LLM fundamentals](03-llm-fundamentals.md)
 - [04 Prompt engineering](04-prompt-engineering.md)
 
+## Two lanes to JSON
+
+```mermaid
+flowchart TD
+    P["Prompt lane
+'please reply with JSON'"] --> M1["Model may comply"]
+    M1 --> V1["Validate afterward
+failures at traffic hours"]
+    S["Schema lane
+constrained decoding"] --> M2["Model must comply"]
+    M2 --> V2["Invalid JSON impossible"]
+```
+
 ## Conceptual foundation
 
 Structured outputs are the bridge between LLMs and software. An LLM that returns free text is a chatbot. An LLM that returns a validated JSON object matching a schema is a function you can compose into a system. Every agent, every RAG pipeline, every LLM-powered feature in production depends on structured outputs. This chapter is the foundation of everything you will build in modules 02 through 09.

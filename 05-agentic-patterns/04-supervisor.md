@@ -17,6 +17,22 @@ Estimated time: 2 hours
 
 - [01 ReAct](01-react.md)
 
+## The supervisor pattern
+
+```mermaid
+flowchart TD
+    U["Task in"] --> S["Supervisor
+reads state, assigns work"]
+    S --> A1["Specialist 1
+tools: KB"]
+    S --> A2["Specialist 2
+tools: orders"]
+    S --> A3["Specialist 3
+tools: refunds"]
+    A1 & A2 & A3 --> S
+    S -->|done| O["Result out"]
+```
+
 ## Conceptual foundation
 
 The supervisor pattern is the most common multi-agent architecture. One LLM - the supervisor - looks at the user's request and decides which specialist agent should handle it. The specialist does its work and returns the result to the supervisor. The supervisor either routes to another specialist, responds to the user, or declares the task complete.

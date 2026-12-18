@@ -177,3 +177,33 @@ What you will be able to do:
 - Negotiate against the published bands and decide between offers
 
 Checkpoint: run the four-week sprint's mock cycle - one technical screen, one system design, one behavioral, all timed and recorded - and score yourself with the interviewer rubric before the first real loop.
+
+## Phase 11 — Agent Skills `beta`
+
+Goal: package expertise. Teach the Agent Skills format and build a runtime that discovers, validates, selects, activates, and executes skills safely.
+
+Modules: [11-agent-skills](11-agent-skills/)
+
+Time: 1 to 2 weeks.
+
+Checkpoint: extend the skill runtime with one original skill of your own and add its activation rows to the test suite.
+
+## Phase 12 — Harness engineering `beta`
+
+Goal: control the agent. Build the control plane - identity, contracts, budgets, approval gates, traces, and recovery - that surrounds the execution plane.
+
+Modules: [12-harness-engineering](12-harness-engineering/)
+
+Time: 1 to 2 weeks.
+
+Checkpoint: add one control the educational harness omits (fleet bulkheads or policy overlays) with tests.
+
+## Phase 13 — Agent security `beta`
+
+Goal: defend the system. Threat-model the agent, mount the attacks safely, and prove the structural defenses in CI.
+
+Modules: [13-agent-security](13-agent-security/)
+
+Time: 1 to 2 weeks.
+
+Checkpoint: run the incident-response tabletop and convert one attack from this module into a permanent CI fixture.

@@ -18,6 +18,17 @@ Estimated time: 2 hours
 - [06 Cost and latency](../06-evals-and-observability/06-cost-and-latency.md)
 - [04 Checkpointing and durability](04-checkpointing-and-durability.md)
 
+## The tiering decision
+
+```mermaid
+flowchart TD
+    IN["Request in"] --> C{"Task class?"}
+    C -->|classification or lookup| CHEAP["Cheap model tier"]
+    C -->|user-facing generation| STRONG["Strong tier"]
+    C -->|background extraction| MID["Mid tier"]
+    CHEAP & MID & STRONG --> OUT["Same contract, priced right"]
+```
+
 ## Conceptual foundation
 
 Cost optimization in production agents is not a one-time exercise; it is a continuous discipline. Agents drift toward higher cost over time: conversations get longer, the eval suite grows, new tools are added. Without active cost management, a $0.03-per-request agent becomes a $0.30-per-request agent in six months.

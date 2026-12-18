@@ -17,6 +17,7 @@ The conceptual and technical base everything else rests on. Read this module fir
 - [03 LLM fundamentals](03-llm-fundamentals.md) - tokenization, context windows, logprobs, model selection
 - [04 Prompt engineering](04-prompt-engineering.md) - system vs. user prompts, few-shot in tool descriptions, prompt versioning
 - [05 Structured outputs and tool calling](05-structured-outputs-and-tools.md) - JSON mode, function calling, Pydantic schemas, retry on validation failure
+- [06 A minimal agent without a framework](06-minimal-agent-without-a-framework.md) - the loop built from scratch with the runnable [`minimal_agent_demo.py`](../examples/minimal_agent_demo.py): tools, history, budget cap
 
 ## Prerequisites
 

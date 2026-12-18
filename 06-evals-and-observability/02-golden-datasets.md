@@ -17,6 +17,20 @@ Estimated time: 2 hours
 
 - [01 Why evals](01-why-evals.md)
 
+## The golden pipeline
+
+```mermaid
+flowchart LR
+    TR["Real traffic"] --> CU["Curator
+cluster, weight, version"]
+    CU --> DS["Golden dataset"]
+    DS --> RN["Runner
+keyless in CI"]
+    RN --> CMP{"Baseline held?"}
+    CMP -- yes --> PASS["Merge allowed"]
+    CMP -- no --> BLK["Regression blocked"]
+```
+
 ## Conceptual foundation
 
 The golden dataset is the foundation of every eval. It is a set of inputs and the expected outputs (or expected trajectories), curated by humans, that the eval runs against. The quality of the eval is bounded by the quality of the dataset: a dataset with wrong labels produces wrong scores.

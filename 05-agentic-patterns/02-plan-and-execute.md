@@ -17,6 +17,19 @@ Estimated time: 2 hours
 
 - [01 ReAct](01-react.md)
 
+## Plan, execute, replan
+
+```mermaid
+flowchart TD
+    Q["Question"] --> P["Planner
+commits step list"]
+    P --> E1["Step 1"] & E2["Step 2"] & E3["Step 3"]
+    E1 & E2 & E3 --> C{"Surprises?"}
+    C -- yes --> RP["Replanner"]
+    RP --> E1
+    C -- no --> S["Synthesize"]
+```
+
 ## Conceptual foundation
 
 Plan-and-execute addresses ReAct's main weakness: on long tasks, the LLM loses sight of the goal. The pattern splits the agent into two roles:

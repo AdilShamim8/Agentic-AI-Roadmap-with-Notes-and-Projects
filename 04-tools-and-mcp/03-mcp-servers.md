@@ -17,6 +17,19 @@ Estimated time: 3 hours
 
 - [02 MCP from scratch](02-mcp-from-scratch.md)
 
+## One server, many consumers
+
+```mermaid
+flowchart TD
+    subgraph Server ["MCP server (streamable HTTP)"]
+        A["Auth at the boundary"] --> P["Per-tool authorization"]
+        P --> TOOLS["Tool implementations"]
+    end
+    C1["Agent A"] -->|MCP| Server
+    C2["Agent B"] -->|MCP| Server
+    C3["Agent C"] -->|MCP| Server
+```
+
 ## Conceptual foundation
 
 The `mcp` Python SDK abstracts the JSON-RPC plumbing. You write Python functions decorated with `@mcp.tool()`, `@mcp.resource()`, or `@mcp.prompt()`, and the SDK handles the protocol. The server runs over stdio by default (for local consumption) and can be configured for SSE or WebSocket for remote consumption.

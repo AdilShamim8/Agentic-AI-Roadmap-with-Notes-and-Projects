@@ -17,6 +17,17 @@ Estimated time: 2 hours
 
 - [01 Why evals](01-why-evals.md)
 
+## Spans in a causal chain
+
+```mermaid
+flowchart LR
+    R["Run"] --> S1["Span: node A"]
+    S1 --> S2["Span: tool call"]
+    S2 --> S3["Span: node B"]
+    S1 -.->|tokens, latency| M["Metrics per span"]
+    S2 -.->|cost| M
+```
+
 ## Conceptual foundation
 
 LangSmith is LangChain's observability and evaluation platform. It traces every LLM call, tool call, and node execution in your agent, and presents the trace as a tree that you can inspect in a web UI. For development, it is how you debug agent failures. For production, it is how you monitor agent health.

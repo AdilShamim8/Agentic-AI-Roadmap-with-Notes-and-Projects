@@ -17,6 +17,20 @@ Estimated time: 3 hours
 
 - [02 Agent handoffs](02-agent-handoffs.md)
 
+## A2A task lifecycle
+
+```mermaid
+stateDiagram-v2
+    [*] --> submitted
+    submitted --> working
+    working --> input_required
+    input_required --> working
+    working --> completed
+    working --> failed
+    completed --> [*]
+    failed --> [*]
+```
+
 ## Conceptual foundation
 
 The Agent-to-Agent (A2A) protocol is to agents what MCP is to tools: an open protocol that decouples agent authoring from agent framework. A2A was announced by Google in April 2025, reached v1.0.0 in 2026, and is now stewarded by the Agentic AI Foundation with SDKs in Python, Go, Java, JS, .NET, and Rust. The promise: an agent built with LangGraph can call an agent built with OpenAI's Agents SDK, which can call an agent built with CrewAI, all speaking the same protocol.

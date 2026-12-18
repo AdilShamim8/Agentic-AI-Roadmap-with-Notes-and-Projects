@@ -17,6 +17,17 @@ Estimated time: 2 hours
 
 - [02 Docker deployment](02-docker-deployment.md)
 
+## Durable super-steps
+
+```mermaid
+flowchart TD
+    N["Node finishes"] --> CP["Checkpoint written"]
+    CP --> NX["Next super-step"]
+    CR["Crash"] -.->|interrupts| CP
+    CP -.->|replay| N2["Resume from boundary
+idempotent tools dedupe"]
+```
+
 ## Conceptual foundation
 
 Checkpointing is what makes an agent durable. After every node execution, LangGraph saves the current state to the checkpointer. If the agent is interrupted (by a crash, by `interrupt()`, by a human pause), the checkpointer allows the agent to resume from the last completed node.

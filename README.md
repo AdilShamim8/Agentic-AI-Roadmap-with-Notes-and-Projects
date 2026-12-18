@@ -4,6 +4,8 @@ A production-grade, hands-on curriculum for building agentic AI systems with Lan
 
 Star this repo to follow updates. To contribute, read [CONTRIBUTING.md](CONTRIBUTING.md) and [STYLING.md](STYLING.md).
 
+New here? Start with [START-HERE.md](START-HERE.md) - prerequisites, five-minute setup, and the beginner path on one page.
+
 ## What this is
 
 A structured learning path that takes you from LLM fundamentals to production multi-agent systems. Every chapter ships with runnable code, a golden dataset, an evaluator, and a production-readiness checklist. Every project is specced to portfolio depth. The goal is not to teach you what agentic AI is — it is to make you an engineer who can ship agentic systems that work.
@@ -37,6 +39,9 @@ The ten modules below are the spine of the roadmap. Each is self-contained with 
 - [08 Production](08-production/) — LangGraph Platform, Docker, Kubernetes, checkpointing, cost optimization, governance, continuous improvement
 - [09 Emerging topics](09-emerging-topics/) — agent OS, long-horizon memory, autonomous SDLC, agentic browsers, self-improving agents, safety
 - [10 Interview preparation](10-interview-preparation/) — the rounds and rubrics, system design cases, mock transcripts, behavioral STAR bank, the four-week sprint
+- [11 Agent Skills](11-agent-skills/) — the Agent Skills format, runtime, and the five working skills in skills/
+- [12 Harness engineering](12-harness-engineering/) — the control plane: grants, budgets, gates, traces, recovery
+- [13 Agent security](13-agent-security/) — threat models, injection and poisoning defenses, safe demonstrations — the rounds and rubrics, system design cases, mock transcripts, behavioral STAR bank, the four-week sprint
 
 ## Field guide
 

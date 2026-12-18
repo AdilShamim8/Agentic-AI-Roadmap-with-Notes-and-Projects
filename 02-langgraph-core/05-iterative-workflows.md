@@ -18,6 +18,17 @@ Estimated time: 2 hours
 - [01 Graph, state, edges, nodes](01-graph-state-edges-nodes.md)
 - [04 Conditional workflows](04-conditional-workflows.md)
 
+## The bounded loop
+
+```mermaid
+flowchart TD
+    M["Model step"] -->|tool call| T["Tool result"]
+    T --> C{"Budget left?"}
+    C -- yes --> M
+    C -- no --> S["Stop deterministically"]
+    M -- no tool call --> F["Final answer"]
+```
+
 ## Conceptual foundation
 
 An iterative workflow is a graph with a cycle: node A produces output, node B evaluates it, and if B is not satisfied the graph routes back to A with feedback. This is the simplest form of reflexion, and it is one of the most effective patterns for improving LLM output quality. A single retry with structured feedback fixes a large fraction of failures that one-shot generation gets wrong.
