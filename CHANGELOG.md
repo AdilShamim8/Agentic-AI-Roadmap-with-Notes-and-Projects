@@ -4,6 +4,48 @@ All notable changes to this repository are documented in this file.
 
 The format is based on Keep a Changelog, and this project adheres to Semantic Versioning for the curriculum structure (individual chapters evolve on their own review cycles).
 
+## [0.5.0] - 2026-11-26
+
+### Added
+
+- Module 11 - Agent Skills: 15 chapters + README; an original skills
+  runtime (`examples/skill_runtime_demo.py`: spec validation, discovery,
+  selection with three outcomes, activation fingerprints, guarded
+  execution); five working skills in `skills/`; 16 tests
+- Module 12 - Harness engineering: 14 chapters + README; the educational
+  agent harness (`examples/agent_harness_demo.py`: deny-by-default
+  grants, task contracts with drift detection, step/time/token budgets,
+  approval gates with approver records, structured traces, checkpoint
+  recovery, cancellation with compensation); 14 tests
+- Module 13 - Agent security: 14 chapters + README; safe demonstrations
+  (`examples/agent_security_demo.py`: injection canaries, memory-write
+  gate, tenant scoping, output-trust checks); 8 tests
+- `01-foundations/06`: the framework-free agent, with
+  `examples/minimal_agent_demo.py` and 7 tests
+- `book-notes/`: four analytical reading guides with verified access
+  levels, plus the book-to-curriculum map
+- `assessments/`: diagnostic, 100-point mastery rubric, coding,
+  debugging, architecture, production-readiness, and capstone
+  assessments, and dimension-mapped remediation
+- `START-HERE.md`: the beginner entry point
+- Projects 11-20: ten new non-duplicating project specs with interview
+  guides (framework-free agent through the pattern benchmark)
+- 26 original Mermaid diagrams across the core modules (63 files now
+  carry diagrams); `docs/` audit, source-coverage matrix, and
+  implementation tracker
+
+### Changed
+
+- README links modules 11-13, START-HERE, and the new sections; ROADMAP
+  gains phases 11-13; version bumps to 0.5.0
+- Link-depth corrections across modules 11-13
+
+### Fixed
+
+- Seven stale solution claims (carried from the 0.4.0 audit)
+
+## [0.4.0] - 2026-11-26 (earlier today)
+
 ## [0.4.0] - 2026-11-26
 
 ### Added
