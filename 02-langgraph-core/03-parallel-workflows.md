@@ -18,6 +18,20 @@ Estimated time: 2 hours
 - [01 Graph, state, edges, nodes](01-graph-state-edges-nodes.md)
 - [02 Sequential workflows](02-sequential-workflows.md)
 
+## Fan-out and fan-in
+
+```mermaid
+flowchart TD
+    A["Prepare node"] -->|Send per item| B1["Worker 1"]
+    A --> B2["Worker 2"]
+    A --> B3["Worker 3"]
+    B1 --> R["Reducer
+merge writes"]
+    B2 --> R
+    B3 --> R
+    R --> S["Synthesize"]
+```
+
 ## Conceptual foundation
 
 Parallel execution in LangGraph is a consequence of the super-step model. If two nodes are both ready to execute in the same super-step (because both have incoming edges from a node that just finished), LangGraph runs them in parallel. The outputs are collected, the reducers are applied, and the merged state is passed to the next super-step. This is fan-out: one node's output triggers multiple downstream nodes. Fan-in is the reverse: multiple nodes feed into a single node that aggregates their outputs.
