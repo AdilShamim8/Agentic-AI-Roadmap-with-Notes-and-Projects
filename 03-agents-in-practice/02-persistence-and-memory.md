@@ -17,6 +17,22 @@ Estimated time: 3 hours
 
 - [01 Conversational agents](01-conversational-agents.md)
 
+## Two memory systems
+
+```mermaid
+flowchart TD
+    subgraph Session ["This conversation"]
+        H["Message history"] --- CP["Checkpointer
+resumes by thread id"]
+    end
+    subgraph Long ["Across conversations"]
+        ST["Store
+facts, preferences"] --- NS["Namespaced per user"]
+    end
+    CP -.->|loads| H
+    NS -.->|retrieves into| H
+```
+
 ## Conceptual foundation
 
 Persistence in LangGraph has two layers: checkpointing and the Store. They serve different purposes and you need both for a production agent.
