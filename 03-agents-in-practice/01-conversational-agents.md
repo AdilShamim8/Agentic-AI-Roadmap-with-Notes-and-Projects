@@ -17,6 +17,18 @@ Estimated time: 3 hours
 
 - [02 LangGraph core](../02-langgraph-core/)
 
+## The message-state loop
+
+```mermaid
+flowchart LR
+    U["User message"] --> M["Agent node
+appends via add_messages"]
+    M -->|tool call| T["ToolNode
+returns ToolMessages"]
+    T --> M
+    M -->|no tool call| R["Reply to user"]
+```
+
 ## Conceptual foundation
 
 A conversational agent is an agent whose state is a list of messages. The user sends a message, the agent appends it to the list, the LLM reads the whole list and either responds (append an assistant message) or calls a tool (append a tool-call message, execute the tool, append a tool-result message, re-invoke the LLM). The loop continues until the LLM responds without a tool call.
